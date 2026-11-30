@@ -1,0 +1,92 @@
+name: Déploiement
+
+# Livraison par FTP vers l'hébergement mutualisé OVH (pas de SSH sur l'offre Perso).
+# Déclenché à chaque fusion d'une PR dans `main` (push sur main) ou à la main. Secret à créer dans GitHub (Settings > Secrets) :
+# FTP_URL (ex. ftp://login:motdepasse@ftp.clusterXXX.hosting.ovh.net/www/).
+# Le domaine pointe sur www/ (non modifiable) : le .htaccess à la racine redirige tout vers public/.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploiement
+  cancel-in-progress: false
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: mbstring, pdo_sqlite, sqlite3
+          coverage: none
+      - run: composer install --no-interaction --prefer-dist --no-progress
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci && npm run build
+      - run: cp .env.example .env && php artisan key:generate
+      - run: php artisan test
+
+  deploy:
+    needs: tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # PHP 8.3 : version minimale visée sur l'hébergement ; vérifie la compatibilité des dépendances.
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: mbstring, pdo_mysql
+          coverage: none
+
+      - name: Dépendances PHP (production)
+        run: composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader --no-progress
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Build du front
+        run: npm ci && npm run build
+
+      # lftp tente le chiffrement TLS et se rabat sur le FTP simple si le serveur le refuse.
+      # Un seul secret : FTP_URL = ftp://identifiant:motdepasse@hote/www/
+      # (caractères spéciaux du mot de passe en pourcent : @ = %40, : = %3A, / = %2F, # = %23).
+      - name: Envoi par FTP
+        env:
+          FTP_URL: ${{ secrets.FTP_URL }}
+        run: |
+          sudo apt-get install -y -qq lftp
+          cat > ftp.lftp <<EOF
+          set ftp:ssl-allow yes
+          set ssl:verify-certificate no
+          set net:max-retries 3
+          set cmd:fail-exit yes
+          open "$FTP_URL"
+          # 1) Application : tout sauf vendor/ (petit), renvoyé à chaque fois.
+          mirror -R --verbose=1 --parallel=4 -x '(^|/)\.git[^/]*(/|$)' -x '(^|/)\.env[^/]*$' -x '^(\.claude|\.legacy|\.github|\.ai|tests|node_modules|vendor)(/|$)' -x '^resources/(js|scss)(/|$)' -x '^storage/(logs|app/backups)(/|$)' -x '^storage/framework/(cache|sessions|views)(/|$)' -x '^(public/hot|public/fonts-manifest\.dev\.json|ftp\.lftp|CLAUDE\.md|AGENTS\.md|boost\.json|\.mcp\.json|phpunit\.xml|\.phpunit\.result\.cache)$' . .
+          # 2) vendor/ (milliers de fichiers) : comparé à la taille seulement, donc seuls les fichiers changés repartent.
+          mirror -R --verbose=1 --parallel=8 --ignore-time -x '(^|/)\.git[^/]*(/|$)' -x '^composer(/|$)' -x '^autoload\.php$' vendor vendor
+          # 3) Autoload de Composer : toujours renvoyé en entier. Ses fichiers gardent la même taille
+          #    d'un build à l'autre (seul le hachage change), la comparaison par taille les sauterait
+          #    et laisserait autoload_real.php et autoload_static.php de deux versions différentes.
+          mirror -R --verbose=1 vendor/composer vendor/composer
+          put -O vendor vendor/autoload.php
+          # 4) Dossiers d'exécution de Laravel : leur contenu n'est jamais envoyé, mais les dossiers
+          #    doivent exister. Le serveur FTP répond 550 si le dossier existe déjà : on tolère l'échec.
+          set cmd:fail-exit no
+          mkdir -p storage/framework/cache/data
+          mkdir -p storage/framework/sessions
+          mkdir -p storage/framework/views
+          mkdir -p storage/logs
+          mkdir -p bootstrap/cache
+          set cmd:fail-exit yes
+          EOF
+          lftp -f ftp.lftp
