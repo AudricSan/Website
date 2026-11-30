@@ -3,7 +3,7 @@ name: Déploiement
 # Livraison par FTP vers l'hébergement mutualisé OVH (pas de SSH sur l'offre Perso).
 # Déclenché à chaque fusion d'une PR dans `main` (push sur main) ou à la main. Secret à créer dans GitHub (Settings > Secrets) :
 # FTP_URL (ex. ftp://login:motdepasse@ftp.clusterXXX.hosting.ovh.net/www/).
-# Le dossier racine du site sur OVH doit pointer vers www/public (Multisite > dossier racine).
+# Le domaine pointe sur www/ (non modifiable) : le .htaccess à la racine redirige tout vers public/.
 on:
   push:
     branches: [main]
