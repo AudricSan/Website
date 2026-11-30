@@ -1,0 +1,4386 @@
+﻿{
+    "Name": "Japanese Vocabulary List",
+    "Version": 1,
+    "Creation": "2022/03/07",
+    "Active": true,
+    "lastuse": "2022/03/07",
+    "score" : 0,
+
+    "List": [
+        {
+            "Francais": "6eme jour du mois",
+            "English": "6th day of the month",
+            "Rōmanji": "muika",
+            "Kanji": "六日",
+            "Kana": "むいか",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "A plus !",
+            "English": "See you later",
+            "Rōmanji": "ja mata, matane",
+            "Kanji": false,
+            "Kana": "じゃあ また，またね",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "acheter",
+            "English": "buy",
+            "Rōmanji": "kau",
+            "Kanji": "買う",
+            "Kana": "かう",
+            "Label": "verb",
+            "Type": false
+        },
+        {
+            "Francais": "acide",
+            "English": "acid",
+            "Rōmanji": "suppai",
+            "Kanji": "酸っぱい",
+            "Kana": "すっぱい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Adjectif",
+            "English": "Adjective",
+            "Rōmanji": "keiyousi",
+            "Kanji": "形容詞",
+            "Kana": "けいようし",
+            "Label": "Adjective",
+            "Type": false
+        },
+        {
+            "Francais": "aimer / preferer / Favori",
+            "English": "like / prefer / favorite",
+            "Rōmanji": "suki desu",
+            "Kanji": "好きです",
+            "Kana": "すきです",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "alcool",
+            "English": "alcohol",
+            "Rōmanji": "sake",
+            "Kanji": "酒",
+            "Kana": "さけ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "alcool de ris",
+            "English": "reef alcohol",
+            "Rōmanji": "nihonshu",
+            "Kanji": "日本酒",
+            "Kana": "にほんしゅ",
+            "Label": "Drink, alcohol",
+            "Type": false
+        },
+        {
+            "Francais": "aller",
+            "English": "go to",
+            "Rōmanji": "iku",
+            "Kanji": "行く",
+            "Kana": "いく",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "amour",
+            "English": "Love",
+            "Rōmanji": "ai",
+            "Kanji": "愛",
+            "Kana": "あい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "appareil photo",
+            "English": "camera",
+            "Rōmanji": "Kamera",
+            "Kanji": "カメラ",
+            "Kana": "かめら",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "après-midi",
+            "English": "After noon",
+            "Rōmanji": "gogo",
+            "Kanji": "午後",
+            "Kana": "ごご",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "araignée",
+            "English": "Spider",
+            "Rōmanji": "kumo",
+            "Kanji": "蜘蛛",
+            "Kana": "くも",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "arc",
+            "English": "arc",
+            "Rōmanji": "Yumi",
+            "Kanji": "弓",
+            "Kana": "ゆみ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "arc et flèches",
+            "English": "bow and arrows",
+            "Rōmanji": "Yumiya",
+            "Kanji": "弓矢",
+            "Kana": "ゆみや",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "arrete",
+            "English": "Stop",
+            "Rōmanji": "yamete",
+            "Kanji": "止めて",
+            "Kana": "やめて",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "au-dessus, sur",
+            "English": "au-dessus, sur",
+            "Rōmanji": "Ue",
+            "Kanji": "上",
+            "Kana": "うえ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "aujourd'hui",
+            "English": "Today",
+            "Rōmanji": "kyou",
+            "Kanji": "今日",
+            "Kana": "きょう",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "automne",
+            "English": "Fall",
+            "Rōmanji": "aki",
+            "Kanji": "秋",
+            "Kana": "あき",
+            "Label": "Season",
+            "Type": false
+        },
+        {
+            "Francais": "autrefois",
+            "English": "formerly",
+            "Rōmanji": "Mukashi  ",
+            "Kanji": "昔",
+            "Kana": "むかし",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "avoir peur",
+            "English": "be afraid",
+            "Rōmanji": "kowai desu",
+            "Kanji": "怖いです",
+            "Kana": "こわいです",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Avoir un animal de compagnie",
+            "English": "Having a pet",
+            "Rōmanji": "Petto o katte imasu",
+            "Kanji": "ペットを飼っています",
+            "Kana": "ぺっとをかっています",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "banane",
+            "English": "banana",
+            "Rōmanji": "banana",
+            "Kanji": "バナナ",
+            "Kana": "ばなな",
+            "Label": "Food, Fruit",
+            "Type": false
+        },
+        {
+            "Francais": "bateau",
+            "English": "boat",
+            "Rōmanji": "fune",
+            "Kanji": "船",
+            "Kana": "ふね",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Beau Parents",
+            "English": "Parents-in-law",
+            "Rōmanji": "Goryooshin",
+            "Kanji": "御両親",
+            "Kana": "ごりょうしん",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "beau, belle",
+            "English": "beautiful",
+            "Rōmanji": "kirei",
+            "Kanji": "綺麗",
+            "Kana": "きれい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "bento de Gare",
+            "English": "bento station",
+            "Rōmanji": "Ekiben",
+            "Kanji": "駅弁",
+            "Kana": "駅弁",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "beurre",
+            "English": "butter",
+            "Rōmanji": "bataa",
+            "Kanji": "バター",
+            "Kana": "ばたー",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Bien",
+            "English": "Good",
+            "Rōmanji": "ii",
+            "Kanji": "良い",
+            "Kana": "いい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "bien, avec attention",
+            "English": "well, with attention",
+            "Rōmanji": "yoku",
+            "Kanji": "良く",
+            "Kana": "よく",
+            "Label": "Adjective",
+            "Type": false
+        },
+        {
+            "Francais": "bienvenu",
+            "English": "welcome",
+            "Rōmanji": "yokoso",
+            "Kanji": false,
+            "Kana": "ようこそ",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "biére",
+            "English": "beer",
+            "Rōmanji": "biiru",
+            "Kanji": "ビール",
+            "Kana": "びーる",
+            "Label": "Drink, Food, alcohol",
+            "Type": false
+        },
+        {
+            "Francais": "bleu",
+            "English": "Blue",
+            "Rōmanji": "ao",
+            "Kanji": "青",
+            "Kana": "あお",
+            "Label": "colors",
+            "Type": false
+        },
+        {
+            "Francais": "blue / green",
+            "English": "blue / green",
+            "Rōmanji": "aoi",
+            "Kanji": "青い",
+            "Kana": "あおい",
+            "Label": "New Year, colors",
+            "Type": false
+        },
+        {
+            "Francais": "boire",
+            "English": "Drink",
+            "Rōmanji": "nomu, nomimasu",
+            "Kanji": "飲む、飲みます",
+            "Kana": "のむ、のみます",
+            "Label": "Drink",
+            "Type": false
+        },
+        {
+            "Francais": "bon marché / pas cher",
+            "English": "Cheap",
+            "Rōmanji": "yasui",
+            "Kanji": "安い",
+            "Kana": "やすい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Bonjour",
+            "English": "hello",
+            "Rōmanji": "konichiwa",
+            "Kanji": false,
+            "Kana": "こんにちは",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "Bonjour (le premier jour de l’an)",
+            "English": "Good morning (the first day of the year)",
+            "Rōmanji": "Akemashite Omodetou (Gozaimasu)",
+            "Kanji": "明けましておめでとう(ございます)",
+            "Kana": "あけましておめでとう(ございます)",
+            "Label": "New Year",
+            "Type": false
+        },
+        {
+            "Francais": "bonjour le matin",
+            "English": "good morning",
+            "Rōmanji": "ohayou gozaimasu",
+            "Kanji": "お早うございます",
+            "Kana": "おはようございます",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Bonne année",
+            "English": "happy new year",
+            "Rōmanji": "akemashite omedetoo",
+            "Kanji": "明けましておめでとう",
+            "Kana": "あけましておめでとう",
+            "Label": "Expression, New Year",
+            "Type": false
+        },
+        {
+            "Francais": "Bonne Nuit",
+            "English": "Good Night",
+            "Rōmanji": "Oyasumi",
+            "Kanji": "お休み",
+            "Kana": "おやすみ",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "bonsoir",
+            "English": "good evening",
+            "Rōmanji": "konbanwa",
+            "Kanji": "今晩は",
+            "Kana": "こんばんは",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "bruyant",
+            "English": "noisy / Loud / Loudly",
+            "Rōmanji": "Urusai",
+            "Kanji": "五月蠅い",
+            "Kana": "うるさい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "bureau",
+            "English": "office",
+            "Rōmanji": "tsukue",
+            "Kanji": "机",
+            "Kana": "つくえ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "ca va bien",
+            "English": "i'm okay",
+            "Rōmanji": "Hai, genki desu",
+            "Kanji": "はい、元気です",
+            "Kana": "げんきです",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "Café",
+            "English": "coffee",
+            "Rōmanji": "Koohii",
+            "Kanji": "珈琲（コーヒー）",
+            "Kana": "こーひー",
+            "Label": "Drink, Food",
+            "Type": false
+        },
+        {
+            "Francais": "calamar",
+            "English": "squid",
+            "Rōmanji": "ika",
+            "Kanji": "烏賊",
+            "Kana": "いか",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "calme",
+            "English": "calm / Quiet",
+            "Rōmanji": "Shizuka",
+            "Kanji": "静か",
+            "Kana": "しずか",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "canapé",
+            "English": "sofa / couch",
+            "Rōmanji": "sofa",
+            "Kanji": "ソファ",
+            "Kana": "そふぁ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "canard",
+            "English": "duck",
+            "Rōmanji": "ahiru",
+            "Kanji": "アヒル",
+            "Kana": "あひる",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "Capitale",
+            "English": "capital",
+            "Rōmanji": "Juuto",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "carotte",
+            "English": "carrot",
+            "Rōmanji": "ninjin",
+            "Kanji": "人参",
+            "Kana": "にんじん",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "ceci",
+            "English": "this",
+            "Rōmanji": "kore",
+            "Kanji": "此れ",
+            "Kana": "これ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "cereale",
+            "English": "cereale",
+            "Rōmanji": "siriaru,kokumotu",
+            "Kanji": "シリアル、穀物",
+            "Kana": "しりある、こくもつ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "cerf",
+            "English": "deer",
+            "Rōmanji": "shika",
+            "Kanji": "鹿",
+            "Kana": "しか",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "Cette année",
+            "English": "this year",
+            "Rōmanji": "kotoshi",
+            "Kanji": "今年",
+            "Kana": "ことし",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "Cette personne ci",
+            "English": "This person",
+            "Rōmanji": "Kochira",
+            "Kanji": "此方",
+            "Kana": "こちら",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "chaise",
+            "English": "chair",
+            "Rōmanji": "isu",
+            "Kanji": "椅子",
+            "Kana": "いす",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "chambre",
+            "English": "bed room",
+            "Rōmanji": "shinshitu",
+            "Kanji": "寝室",
+            "Kana": "しんしつ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Chance",
+            "English": "chance / Luck",
+            "Rōmanji": "Chansu",
+            "Kanji": "チャンス",
+            "Kana": "ちゃんす",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Chat",
+            "English": "Cat",
+            "Rōmanji": "neko",
+            "Kanji": "猫",
+            "Kana": "ねこ",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "chaud",
+            "English": "Hot",
+            "Rōmanji": "atsui",
+            "Kanji": "熱い",
+            "Kana": "あつい",
+            "Label": "Adjective",
+            "Type": false
+        },
+        {
+            "Francais": "cheesburger",
+            "English": "cheesburger",
+            "Rōmanji": "tiizubaagaa",
+            "Kanji": "チーズバーガー",
+            "Kana": "ちーずばーがー",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "chemise",
+            "English": "shirt",
+            "Rōmanji": "shatsu",
+            "Kanji": "シャツ",
+            "Kana": "しゃつ",
+            "Label": "Clothing, Wearable",
+            "Type": false
+        },
+        {
+            "Francais": "cher / elever / Couteux",
+            "English": "Expensive",
+            "Rōmanji": "takai",
+            "Kanji": "高い",
+            "Kana": "たかい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "cheveux",
+            "English": "hair",
+            "Rōmanji": "kami",
+            "Kanji": "髪",
+            "Kana": "かみ",
+            "Label": "Body part",
+            "Type": false
+        },
+        {
+            "Francais": "chien",
+            "English": "Dog",
+            "Rōmanji": "inu",
+            "Kanji": "犬",
+            "Kana": "いぬ",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "chocolat",
+            "English": "chocolate",
+            "Rōmanji": "tyokoreeto",
+            "Kanji": "チョコレート",
+            "Kana": "ちょこれーと",
+            "Label": "Candy",
+            "Type": false
+        },
+        {
+            "Francais": "choisir",
+            "English": "choose",
+            "Rōmanji": "erabu, erande erabanai",
+            "Kanji": "選ぶ",
+            "Kana": "えらぶ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "chose",
+            "English": "a thing / a items",
+            "Rōmanji": "Mono",
+            "Kanji": "物",
+            "Kana": "もの",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "chou",
+            "English": "cabbage",
+            "Rōmanji": "kyabetu",
+            "Kanji": "キャベツ",
+            "Kana": "きゃべつ",
+            "Label": "Vegetable",
+            "Type": false
+        },
+        {
+            "Francais": "chêvre",
+            "English": "goat",
+            "Rōmanji": "yagi",
+            "Kanji": "山羊",
+            "Kana": "やぎ",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "ciel",
+            "English": "sky",
+            "Rōmanji": "sora",
+            "Kanji": "空",
+            "Kana": "そら",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Cinq Personnes",
+            "English": "Five people",
+            "Rōmanji": "go nin",
+            "Kanji": "五人",
+            "Kana": "ごにん",
+            "Label": "Counting",
+            "Type": false
+        },
+        {
+            "Francais": "citron",
+            "English": "lemon",
+            "Rōmanji": "remon",
+            "Kanji": "檸檬（レモン）",
+            "Kana": "れもん",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Citrouille",
+            "English": "Pumpkin",
+            "Rōmanji": "Kabocha",
+            "Kanji": "南瓜",
+            "Kana": "かぼちゃ",
+            "Label": "Vegetable",
+            "Type": false
+        },
+        {
+            "Francais": "clé",
+            "English": "key",
+            "Rōmanji": "kagi",
+            "Kanji": "鍵",
+            "Kana": "かぎ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "coca cola",
+            "English": "Coke",
+            "Rōmanji": "kokakoora",
+            "Kanji": "コカ コーラ",
+            "Kana": "こか こーら",
+            "Label": "Drink",
+            "Type": false
+        },
+        {
+            "Francais": "colombe, pigeon",
+            "English": "dove / Pigeon",
+            "Rōmanji": "hato",
+            "Kanji": "鳩",
+            "Kana": "はと",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "combien de personnes",
+            "English": "how many poeple",
+            "Rōmanji": "nan nin",
+            "Kanji": "何人",
+            "Kana": "なんにん",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "comme ci, comme ca ?",
+            "English": "like this, like that?",
+            "Rōmanji": "maamaa",
+            "Kanji": false,
+            "Kana": "まあまあ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "comment ca va?",
+            "English": "how are you",
+            "Rōmanji": "o genki desu ka",
+            "Kanji": "お元気ですか",
+            "Kana": "おげんきですか",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "Comment vous appelez-vous",
+            "English": "what's your name",
+            "Rōmanji": "O namae wa nan desu ka",
+            "Kanji": "お名前は何ですか",
+            "Kana": "おなまえはなんですか",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "communiquer",
+            "English": "communicate",
+            "Rōmanji": "Renraku, renrakushimasu",
+            "Kanji": "連絡、連絡します",
+            "Kana": "れんらく、れんらくします",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "comprendre",
+            "English": "understand",
+            "Rōmanji": "Wakaru",
+            "Kanji": "分かる",
+            "Kana": "わかる",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Compteur de personnes",
+            "English": "People counter",
+            "Rōmanji": "Hitori",
+            "Kanji": "一人",
+            "Kana": "ひとり",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "compteur général un",
+            "English": "general counter one",
+            "Rōmanji": "Hitotsu",
+            "Kanji": "一つ",
+            "Kana": "ひとつ",
+            "Label": "Counting",
+            "Type": false
+        },
+        {
+            "Francais": "concombre",
+            "English": "cucumber",
+            "Rōmanji": "kyuuri",
+            "Kanji": "胡瓜（キュウリ）",
+            "Kana": "きゅうり",
+            "Label": "Vegetable",
+            "Type": false
+        },
+        {
+            "Francais": "confiture",
+            "English": "jam",
+            "Rōmanji": "jamu",
+            "Kanji": "ジャム",
+            "Kana": "じゃむ",
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "continuer",
+            "English": "continue",
+            "Rōmanji": "tsuzuku",
+            "Kanji": "続く",
+            "Kana": "つづく",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "corée",
+            "English": "Korea",
+            "Rōmanji": "kankoku",
+            "Kanji": "韓国",
+            "Kana": "かんこく",
+            "Label": "country",
+            "Type": false
+        },
+        {
+            "Francais": "couper",
+            "English": "cut",
+            "Rōmanji": "Kiru",
+            "Kanji": "切る",
+            "Kana": "きる",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Courage",
+            "English": "Courage",
+            "Rōmanji": "yuuki",
+            "Kanji": "勇気",
+            "Kana": "ゆうき",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Courir, voyager, conduire",
+            "English": "Running, traveling, driving",
+            "Rōmanji": "Hashiru, hashirimasu",
+            "Kanji": "走る、走ります",
+            "Kana": "はしる、はしります",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "crabe",
+            "English": "crab",
+            "Rōmanji": "kani",
+            "Kanji": "蟹（カニ）",
+            "Kana": "かに",
+            "Label": "Animals, Food",
+            "Type": false
+        },
+        {
+            "Francais": "crevette",
+            "English": "shrimp",
+            "Rōmanji": "ebi",
+            "Kanji": "海老（エビ）",
+            "Kana": "えび",
+            "Label": "fish",
+            "Type": false
+        },
+        {
+            "Francais": "Crocodiles",
+            "English": "Crocodiles",
+            "Rōmanji": "wani",
+            "Kanji": "鰐（ワニ）",
+            "Kana": "わに",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "crème glacée",
+            "English": "ice cream",
+            "Rōmanji": "aisukurimu",
+            "Kanji": "アイスクリーム",
+            "Kana": "あいすくりーむ",
+            "Label": "Dishies",
+            "Type": false
+        },
+        {
+            "Francais": "cuisine (la piece)",
+            "English": "kitchen",
+            "Rōmanji": "Kitchin",
+            "Kanji": "キッチン",
+            "Kana": "きっちん",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "cuisine (la piece, plus ancien)",
+            "English": "old word for kitchen",
+            "Rōmanji": "Daidokoro",
+            "Kanji": "台所",
+            "Kana": "だいどころ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Cuisine (nationale)",
+            "English": "Cooking (national)",
+            "Rōmanji": "Ryoori",
+            "Kanji": "料理",
+            "Kana": "りょうり",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "cuisse",
+            "English": "thigh",
+            "Rōmanji": "Momo, futomomo",
+            "Kanji": "腿、太腿",
+            "Kana": "もも、ふともも",
+            "Label": "Body part",
+            "Type": false
+        },
+        {
+            "Francais": "célèbre",
+            "English": "famous",
+            "Rōmanji": "Yuumei",
+            "Kanji": "有名",
+            "Kana": "ゆうめい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "d'abord",
+            "English": "first of all",
+            "Rōmanji": "saisyoni,mazu",
+            "Kanji": "最初に、先ず",
+            "Kana": "さいしょに、まず",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "d'où",
+            "English": "from where",
+            "Rōmanji": "dokokara",
+            "Kanji": "何処から",
+            "Kana": "どこから",
+            "Label": "Asking Word",
+            "Type": false
+        },
+        {
+            "Francais": "delicieux / savoureux",
+            "English": "delicious / tasty",
+            "Rōmanji": "oishii",
+            "Kanji": "美味しい",
+            "Kana": "おいしい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Dessin",
+            "English": "Draw",
+            "Rōmanji": "e",
+            "Kanji": "絵",
+            "Kana": "え",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Dessiner ",
+            "English": "Drawing",
+            "Rōmanji": "kaku",
+            "Kanji": "描く",
+            "Kana": "かく",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "deux personnes",
+            "English": "two poeple",
+            "Rōmanji": "futari",
+            "Kanji": "二人",
+            "Kana": "ふたり",
+            "Label": "Counting",
+            "Type": false
+        },
+        {
+            "Francais": "divinité / Esprit",
+            "English": "divinity / Spirit",
+            "Rōmanji": "kami",
+            "Kanji": "神",
+            "Kana": "かみ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "douleureux",
+            "English": "painful",
+            "Rōmanji": "itai",
+            "Kanji": "痛い",
+            "Kana": "いたい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "doux",
+            "English": "sweet",
+            "Rōmanji": "amai",
+            "Kanji": "甘い",
+            "Kana": "あまい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "dromadaire ",
+            "English": "dromedary",
+            "Rōmanji": "rakuda",
+            "Kanji": "駱駝",
+            "Kana": "らくだ",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "désolé de partir avant vous",
+            "English": "sorry to go before you",
+            "Rōmanji": "osakini shitsureishimasu",
+            "Kanji": "お先に失礼します",
+            "Kana": "おさきにしつれいします",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "eau (froide, élément)",
+            "English": "water (cold, element)",
+            "Rōmanji": "mizu",
+            "Kanji": "水",
+            "Kana": "みず",
+            "Label": "Drink",
+            "Type": false
+        },
+        {
+            "Francais": "echec",
+            "English": "failure",
+            "Rōmanji": "shippai",
+            "Kanji": "失敗",
+            "Kana": "しっぱい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Ecole",
+            "English": "School",
+            "Rōmanji": "gakkou",
+            "Kanji": "学校",
+            "Kana": "がっこう",
+            "Label": "place",
+            "Type": false
+        },
+        {
+            "Francais": "elle/la",
+            "English": "she/he",
+            "Rōmanji": "kanojo",
+            "Kanji": "彼女",
+            "Kana": "かのじょ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "empirer, se déteriorer",
+            "English": "to get worse, to deteriorate",
+            "Rōmanji": "akka suru",
+            "Kanji": "悪化する",
+            "Kana": "あっかする",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Employer",
+            "English": "Employ",
+            "Rōmanji": "Kaishain",
+            "Kanji": "会社員",
+            "Kana": "かいしゃいん",
+            "Label": "Works",
+            "Type": false
+        },
+        {
+            "Francais": "en effet",
+            "English": "as a matter of fact",
+            "Rōmanji": "sou desu",
+            "Kanji": false,
+            "Kana": "そうです",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "Enchanté",
+            "English": "Nice to meet you",
+            "Rōmanji": "Yoroshiku(Onegqishimasu)",
+            "Kanji": "よろしく(お願いします)",
+            "Kana": "よろしく(おねがいします)",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "Enchanté",
+            "English": "Nice to meet you",
+            "Rōmanji": "hajime mashite",
+            "Kanji": "初めまして",
+            "Kana": "はじめまして",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Enfant",
+            "English": "Child",
+            "Rōmanji": "Okosan",
+            "Kanji": "お子さん",
+            "Kana": "おこさん",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "Enfant",
+            "English": "Child",
+            "Rōmanji": "Kodomo",
+            "Kanji": "子供",
+            "Kana": "こども",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "Ensseignant/te",
+            "English": "Teacher",
+            "Rōmanji": "Kyooshi",
+            "Kanji": "教師",
+            "Kana": "きょうし",
+            "Label": "Works",
+            "Type": false
+        },
+        {
+            "Francais": "entraîner",
+            "English": "train / Practice",
+            "Rōmanji": "renshuu suru",
+            "Kanji": "練習する",
+            "Kana": "れんしゅうする",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Entreprise",
+            "English": "Company",
+            "Rōmanji": "Kaisha",
+            "Kanji": "会社",
+            "Kana": "かいしゃ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "epicé  / revelé / Salé",
+            "English": "spicy / salty",
+            "Rōmanji": "karai/siokarai",
+            "Kanji": "辛い/塩辛い",
+            "Kana": "からい/しおからい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "estomac",
+            "English": "stomach",
+            "Rōmanji": "i",
+            "Kanji": "胃",
+            "Kana": "い",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "etoile",
+            "English": "star",
+            "Rōmanji": "hoshi",
+            "Kanji": "星",
+            "Kana": "ほし",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Extérieur",
+            "English": "outside",
+            "Rōmanji": "Soto",
+            "Kanji": "外",
+            "Kana": "そと",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "famille",
+            "English": "Familly",
+            "Rōmanji": "kazoku",
+            "Kanji": "家族",
+            "Kana": "かぞく",
+            "Label": "Familly",
+            "Type": false
+        },
+        {
+            "Francais": "Femme / Epouse",
+            "English": "Wife",
+            "Rōmanji": "Kanai",
+            "Kanji": "家内",
+            "Kana": "かない",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "Femme / Epouse",
+            "English": "Wife",
+            "Rōmanji": "Tsuma",
+            "Kanji": "妻",
+            "Kana": "つま",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "Femme / Epouse",
+            "English": "Wife",
+            "Rōmanji": "Okusan",
+            "Kanji": "奥さん",
+            "Kana": "おくさん",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "femme au foyer",
+            "English": "housewife",
+            "Rōmanji": "shufu",
+            "Kanji": "主婦",
+            "Kana": "しゅふ",
+            "Label": "Works",
+            "Type": false
+        },
+        {
+            "Francais": "fenêtres",
+            "English": "windows",
+            "Rōmanji": "Mado",
+            "Kanji": "窓",
+            "Kana": "まど",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Fermier",
+            "English": "Farmer",
+            "Rōmanji": "nouka",
+            "Kanji": "農家",
+            "Kana": "のうか",
+            "Label": "Works",
+            "Type": false
+        },
+        {
+            "Francais": "Feu",
+            "English": "Fire",
+            "Rōmanji": "hi",
+            "Kanji": "火",
+            "Kana": "ひ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "feuille d'arbre",
+            "English": "tree leaf",
+            "Rōmanji": "ha",
+            "Kanji": "葉",
+            "Kana": "は",
+            "Label": "Plant",
+            "Type": false
+        },
+        {
+            "Francais": "feuille d'automne",
+            "English": "autumn leaf",
+            "Rōmanji": "kouyou",
+            "Kanji": "紅葉",
+            "Kana": "こうよう",
+            "Label": "Plant",
+            "Type": false
+        },
+        {
+            "Francais": "Fille",
+            "English": "Girl",
+            "Rōmanji": "Musume",
+            "Kanji": "娘",
+            "Kana": "むすめ",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "Fille",
+            "English": "Girl",
+            "Rōmanji": "Musumesan",
+            "Kanji": "娘さん",
+            "Kana": "むすめさん",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "Fils",
+            "English": "Boy",
+            "Rōmanji": "Musukosan",
+            "Kanji": "息子さん",
+            "Kana": "むすこさん",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "Fils",
+            "English": "Boy",
+            "Rōmanji": "Musuko",
+            "Kanji": "息子",
+            "Kana": "むすこ",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "fleche",
+            "English": "arrow",
+            "Rōmanji": "ya",
+            "Kanji": "矢",
+            "Kana": "や",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Fleur",
+            "English": "flower",
+            "Rōmanji": "Hana",
+            "Kanji": "花",
+            "Kana": "はな",
+            "Label": "Plant",
+            "Type": false
+        },
+        {
+            "Francais": "fleur de cerisier",
+            "English": "cherry blossom",
+            "Rōmanji": "sakura",
+            "Kanji": "桜",
+            "Kana": "さくら",
+            "Label": "Plant",
+            "Type": false
+        },
+        {
+            "Francais": "Fleur, nez",
+            "English": "flower / nose",
+            "Rōmanji": "hana",
+            "Kanji": "花",
+            "Kana": "はな",
+            "Label": "Plant",
+            "Type": false
+        },
+        {
+            "Francais": "flèche",
+            "English": "arrow",
+            "Rōmanji": "Ya",
+            "Kanji": "矢",
+            "Kana": "や",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "fonctionaire",
+            "English": "functionary",
+            "Rōmanji": "komuin",
+            "Kanji": "公務員",
+            "Kana": "こうむいん",
+            "Label": "Works",
+            "Type": false
+        },
+        {
+            "Francais": "Fond / Interieur",
+            "English": "Background / Interior",
+            "Rōmanji": "Oku",
+            "Kanji": "奥",
+            "Kana": "おく",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "fraise",
+            "English": "strawberry",
+            "Rōmanji": "ichigo",
+            "Kanji": "苺",
+            "Kana": "いちご",
+            "Label": "Food, Fruit",
+            "Type": false
+        },
+        {
+            "Francais": "Frere / Soeur",
+            "English": "Brother / Sister",
+            "Rōmanji": "Kyoodai",
+            "Kanji": "兄弟姉妹",
+            "Kana": "きょうだい",
+            "Label": "Familly",
+            "Type": false
+        },
+        {
+            "Francais": "Frere ainé",
+            "English": "Older brother",
+            "Rōmanji": "Oniisan",
+            "Kanji": "お兄さん",
+            "Kana": "おにいさん",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "Frere ainé",
+            "English": "Older brother",
+            "Rōmanji": "ani",
+            "Kanji": "兄",
+            "Kana": "あに",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "Frere cadet",
+            "English": "Older Sister",
+            "Rōmanji": "otooto",
+            "Kanji": "弟",
+            "Kana": "おとうと",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "Frere cadet",
+            "English": "Older Sister",
+            "Rōmanji": "otootosan",
+            "Kanji": "弟さん",
+            "Kana": "おとうとさん",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "froid / Frais",
+            "English": "could / fresh",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "fromage",
+            "English": "chees",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "gare, station",
+            "English": "station",
+            "Rōmanji": "eki",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "gateau / sucrerie / confiserie",
+            "English": "cake / candy / confectionery",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Candy, Food",
+            "Type": false
+        },
+        {
+            "Francais": "gateau sec / biscuit",
+            "English": "biscuit",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "glacé",
+            "English": "iced",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Adjective",
+            "Type": false
+        },
+        {
+            "Francais": "grand",
+            "English": "large",
+            "Rōmanji": "ooki",
+            "Kanji": "大きい",
+            "Kana": "おおきい",
+            "Label": "Adjective",
+            "Type": false
+        },
+        {
+            "Francais": "Grand Mére",
+            "English": "Grandmother",
+            "Rōmanji": "Sobo",
+            "Kanji": "祖母",
+            "Kana": "そぼ",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "Grand Mére",
+            "English": "Grandmother",
+            "Rōmanji": "obaasan, obaachan",
+            "Kanji": "お婆さん(ちゃん)",
+            "Kana": "おばあさん(ちゃん)",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "Grand Pére",
+            "English": "Grandfather",
+            "Rōmanji": "ojiisan, ojiichan",
+            "Kanji": "お爺さん(ちゃん)",
+            "Kana": "おじいさん(ちゃん)",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "Grand Pére",
+            "English": "Grandfather",
+            "Rōmanji": "Sofu",
+            "Kanji": "祖父",
+            "Kana": "祖父",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "grenouille",
+            "English": "frog",
+            "Rōmanji": "kaeru",
+            "Kanji": "蛙",
+            "Kana": "かえる",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "Grillon",
+            "English": "Cricket",
+            "Rōmanji": "matsumushi",
+            "Kanji": "松虫",
+            "Kana": "まつむし",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Génial / Incroyable",
+            "English": "Great / Amazing",
+            "Rōmanji": "Sugoi",
+            "Kanji": false,
+            "Kana": "すごい",
+            "Label": "Adjective",
+            "Type": false
+        },
+        {
+            "Francais": "hamburger",
+            "English": "hamburger",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "haut",
+            "English": "up / hight / Top",
+            "Rōmanji": "takai",
+            "Kanji": "高い",
+            "Kana": "たかい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Herbe",
+            "English": "Grass",
+            "Rōmanji": "Kusa",
+            "Kanji": "草",
+            "Kana": "くさ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Hier",
+            "English": "yesterday",
+            "Rōmanji": "Kinou",
+            "Kanji": "昨日",
+            "Kana": "きのう",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "hiver",
+            "English": "winter",
+            "Rōmanji": "fuyu",
+            "Kanji": "冬",
+            "Kana": "ふゆ",
+            "Label": "Season",
+            "Type": false
+        },
+        {
+            "Francais": "Homme",
+            "English": "Male",
+            "Rōmanji": "otoko",
+            "Kanji": "男",
+            "Kana": "おとこ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "hot-dog",
+            "English": "hotdog",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Dishies",
+            "Type": false
+        },
+        {
+            "Francais": "ici",
+            "English": "here",
+            "Rōmanji": "koko",
+            "Kanji": "此処",
+            "Kana": "ここ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "il  ",
+            "English": "he",
+            "Rōmanji": "kare ",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "il y a",
+            "English": "there is",
+            "Rōmanji": "Aru, arimasu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Il était une fois",
+            "English": "one upon a time",
+            "Rōmanji": "Mukashi mukashi",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Ils",
+            "English": "they",
+            "Rōmanji": "Karera",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "ingénieur",
+            "English": "engineer",
+            "Rōmanji": "enjinia",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "insecte",
+            "English": "insect",
+            "Rōmanji": "mushi",
+            "Kanji": "虫",
+            "Kana": "むし",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "Je ne sais pas",
+            "English": "i don’t know",
+            "Rōmanji": "wakarimasen",
+            "Kanji": false,
+            "Kana": "わかりません",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Je, Moi",
+            "English": "I, Me",
+            "Rōmanji": "Watashi",
+            "Kanji": "私",
+            "Kana": "わたし",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Jeune",
+            "English": "Young",
+            "Rōmanji": "Wakai",
+            "Kanji": "若い",
+            "Kana": "わかい",
+            "Label": "Adjective",
+            "Type": false
+        },
+        {
+            "Francais": "jolie",
+            "English": "nice",
+            "Rōmanji": "kirei",
+            "Kanji": "綺麗",
+            "Kana": "きれい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "journal",
+            "English": "news paper",
+            "Rōmanji": "shinbun",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "journaliste",
+            "English": "journalist",
+            "Rōmanji": "kisha",
+            "Kanji": "記者",
+            "Kana": "きしゃ",
+            "Label": "Works",
+            "Type": false
+        },
+        {
+            "Francais": "jumeau",
+            "English": "twin",
+            "Rōmanji": "futago",
+            "Kanji": "双子",
+            "Kana": "ふたご",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Jus",
+            "English": "juice",
+            "Rōmanji": "Juusu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Drink",
+            "Type": false
+        },
+        {
+            "Francais": "j’abite en / a  —",
+            "English": "I live in / to -",
+            "Rōmanji": "— ni sunde imasu",
+            "Kanji": "— に住んでいます",
+            "Kana": "— にすんでいます",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "l'air / Atmosphere",
+            "English": "the air / Atmosphere",
+            "Rōmanji": "kuuki",
+            "Kanji": "空気",
+            "Kana": "くうき",
+            "Label": "Earth",
+            "Type": false
+        },
+        {
+            "Francais": "l'argent",
+            "English": "money",
+            "Rōmanji": "okane",
+            "Kanji": "お金",
+            "Kana": "おかね",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "l'eau froide",
+            "English": "could water",
+            "Rōmanji": "mizu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Drink, Food",
+            "Type": false
+        },
+        {
+            "Francais": "L'objet",
+            "English": "The object",
+            "Rōmanji": "mono",
+            "Kanji": "物",
+            "Kana": "もの",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "l'ocasion (l'oportunité)",
+            "English": "the opportunity",
+            "Rōmanji": "kikai",
+            "Kanji": "機会",
+            "Kana": "きかい",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "l'oiseau",
+            "English": "bird",
+            "Rōmanji": "tori",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "l'orloge",
+            "English": "the clock",
+            "Rōmanji": "tokei",
+            "Kanji": "時計",
+            "Kana": "とけい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "la biere",
+            "English": "beer",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Drink, alcohol",
+            "Type": false
+        },
+        {
+            "Francais": "la boite repas",
+            "English": "lunch box",
+            "Rōmanji": "bento",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "la carte / le menu",
+            "English": "the menu",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "la chance",
+            "English": "the chance",
+            "Rōmanji": "Chansu",
+            "Kanji": false,
+            "Kana": "チャンス",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "la chance (l’oportinité)",
+            "English": "opportunity",
+            "Rōmanji": "kikai",
+            "Kanji": "機会",
+            "Kana": "きかい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "la cuillere",
+            "English": "spoon",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "La Cuisine (lieux - Mots Anglais)",
+            "English": "The Kitchen (locations)",
+            "Rōmanji": "Kitchin",
+            "Kanji": false,
+            "Kana": "キッチン",
+            "Label": "place",
+            "Type": false
+        },
+        {
+            "Francais": "la Cuisine (lieux)",
+            "English": "The Kitchen (locations)",
+            "Rōmanji": "daidokoro",
+            "Kanji": "台所",
+            "Kana": "だいどころ",
+            "Label": "place",
+            "Type": false
+        },
+        {
+            "Francais": "La cuisine (nationale)",
+            "English": "cookery",
+            "Rōmanji": "ryoori",
+            "Kanji": "料理",
+            "Kana": "りょうり",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "la cuisine japonaise",
+            "English": "japanese cooking",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "La famille",
+            "English": "The family",
+            "Rōmanji": "Kazoku",
+            "Kanji": "家族",
+            "Kana": "かぞく",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "La famille",
+            "English": "The family",
+            "Rōmanji": "Gokazoku",
+            "Kanji": "御家族",
+            "Kana": "ごかぞく",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "la fourchette",
+            "English": "fork",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "kitchen utensil",
+            "Type": false
+        },
+        {
+            "Francais": "La jambe",
+            "English": "The leg",
+            "Rōmanji": "ashi",
+            "Kanji": "足",
+            "Kana": "あし",
+            "Label": "Body part",
+            "Type": false
+        },
+        {
+            "Francais": "La lune",
+            "English": "moon",
+            "Rōmanji": "Tsuki",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "la mer",
+            "English": "sea",
+            "Rōmanji": "umi",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "place",
+            "Type": false
+        },
+        {
+            "Francais": "la pizza",
+            "English": "pizza",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "la salade de legume",
+            "English": "the legume salad",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food, Vegetable",
+            "Type": false
+        },
+        {
+            "Francais": "la semaine dernière",
+            "English": "last week",
+            "Rōmanji": "Senshuu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "la soupe",
+            "English": "the soup",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food, Vegetable",
+            "Type": false
+        },
+        {
+            "Francais": "la soupe miso",
+            "English": "miso soup",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Dishies",
+            "Type": false
+        },
+        {
+            "Francais": "la station / La gare",
+            "English": "The station",
+            "Rōmanji": "eki",
+            "Kanji": "駅",
+            "Kana": "えき",
+            "Label": "place",
+            "Type": false
+        },
+        {
+            "Francais": "la vaiselle / les couvert",
+            "English": "dishes / cutlery",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "kitchen utensil",
+            "Type": false
+        },
+        {
+            "Francais": "la voie",
+            "English": "The way - The Track",
+            "Rōmanji": "koe",
+            "Kanji": "声",
+            "Kana": "こえ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "lait de chevre",
+            "English": "goat's milk",
+            "Rōmanji": "yaginyu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "laitue",
+            "English": "lettuce",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Vegetable",
+            "Type": false
+        },
+        {
+            "Francais": "Lapin",
+            "English": "Rabbit / Bunny",
+            "Rōmanji": "Usagi",
+            "Kanji": "兎",
+            "Kana": "うさぎ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Le bois, la forèt",
+            "English": "The wood, the forest",
+            "Rōmanji": "Mori",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "place",
+            "Type": false
+        },
+        {
+            "Francais": "le bol de ris",
+            "English": "the bowl of sweetbreads",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "le bonbon",
+            "English": "the candy",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Candy, Food",
+            "Type": false
+        },
+        {
+            "Francais": "le café / le salon de thé",
+            "English": "the coffee shop / tea room",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "le couteau",
+            "English": "the knife",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "kitchen utensil",
+            "Type": false
+        },
+        {
+            "Francais": "le cuisine d’un pays",
+            "English": "the kitchen of a country",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "le curry",
+            "English": "the curry",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Dishies, Food",
+            "Type": false
+        },
+        {
+            "Francais": "le dejeuner",
+            "English": "the lunch",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Dishies",
+            "Type": false
+        },
+        {
+            "Francais": "Le devoir",
+            "English": "Homework",
+            "Rōmanji": "shukudai",
+            "Kanji": "宿題",
+            "Kana": "しゅくだい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "le diner",
+            "English": "the diner",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "le fast food",
+            "English": "fast food",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Le feu",
+            "English": "fire",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "le gaz",
+            "English": "gas",
+            "Rōmanji": "gasu",
+            "Kanji": "ガス",
+            "Kana": "がす",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "le japonais",
+            "English": "Japanese",
+            "Rōmanji": "nihongo",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Nationality",
+            "Type": false
+        },
+        {
+            "Francais": "le jus de fruit",
+            "English": "fruit juice",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Drink",
+            "Type": false
+        },
+        {
+            "Francais": "le lait",
+            "English": "the milk",
+            "Rōmanji": "miluku / Gyuniyu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Drink",
+            "Type": false
+        },
+        {
+            "Francais": "le magasin de",
+            "English": "the store of",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "place",
+            "Type": false
+        },
+        {
+            "Francais": "Le matin",
+            "English": "The morning",
+            "Rōmanji": "asa",
+            "Kanji": "朝",
+            "Kana": "あさ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Le metier",
+            "English": "The job",
+            "Rōmanji": "Shigoto",
+            "Kanji": "仕事",
+            "Kana": "しごと",
+            "Label": "Works",
+            "Type": false
+        },
+        {
+            "Francais": "le médecin",
+            "English": "the doctor",
+            "Rōmanji": "isha",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Works",
+            "Type": false
+        },
+        {
+            "Francais": "le métier",
+            "English": "the job",
+            "Rōmanji": "oshigoto",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Works",
+            "Type": false
+        },
+        {
+            "Francais": "le nom",
+            "English": "the name",
+            "Rōmanji": "namae",
+            "Kanji": "名前",
+            "Kana": "なまえ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "le petit dejeuner",
+            "English": "breakfast",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Le poisson",
+            "English": "The fish",
+            "Rōmanji": "Sakana",
+            "Kanji": "魚",
+            "Kana": "さかな",
+            "Label": "Animals, Food",
+            "Type": false
+        },
+        {
+            "Francais": "le pont",
+            "English": "the bridge",
+            "Rōmanji": "hashi",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "le repas",
+            "English": "the meal",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Dishies",
+            "Type": false
+        },
+        {
+            "Francais": "le repos",
+            "English": "rest",
+            "Rōmanji": "yasumi",
+            "Kanji": "休み",
+            "Kana": "やすみ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "le restaurant",
+            "English": "the restaurant",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "place",
+            "Type": false
+        },
+        {
+            "Francais": "le sandwich",
+            "English": "the sandwich",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "le sucre",
+            "English": "sugar",
+            "Rōmanji": "satou",
+            "Kanji": "砂糖",
+            "Kana": "さとう",
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "le thé (thé vert)",
+            "English": "tea (green tea)",
+            "Rōmanji": "ocha",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Drink",
+            "Type": false
+        },
+        {
+            "Francais": "le thé anglais",
+            "English": "English tea",
+            "Rōmanji": "koocha",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Drink",
+            "Type": false
+        },
+        {
+            "Francais": "le train",
+            "English": "the train",
+            "Rōmanji": "densha",
+            "Kanji": "電車",
+            "Kana": "でんしゃ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "le verre",
+            "English": "the glass",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "kitchen utensil",
+            "Type": false
+        },
+        {
+            "Francais": "le verre (gobelet)",
+            "English": "the glass (cup)",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "kitchen utensil",
+            "Type": false
+        },
+        {
+            "Francais": "le vin",
+            "English": "the wine",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Drink, alcohol",
+            "Type": false
+        },
+        {
+            "Francais": "le visage",
+            "English": "the face",
+            "Rōmanji": "kao",
+            "Kanji": "顔",
+            "Kana": "かお",
+            "Label": "Body part",
+            "Type": false
+        },
+        {
+            "Francais": "Le volume sonore",
+            "English": "The sound volume",
+            "Rōmanji": "Oto",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "le wiskey",
+            "English": "the wiskey",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Drink, alcohol",
+            "Type": false
+        },
+        {
+            "Francais": "legume",
+            "English": "vegetable",
+            "Rōmanji": "yasai",
+            "Kanji": "野菜",
+            "Kana": "やさい",
+            "Label": "Food, Vegetable",
+            "Type": false
+        },
+        {
+            "Francais": "lent / tard",
+            "English": "slow / late",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "lequel, laquelle ?",
+            "English": "which one?",
+            "Rōmanji": "dore",
+            "Kanji": false,
+            "Kana": "どれ",
+            "Label": "Asking Word",
+            "Type": false
+        },
+        {
+            "Francais": "les baguette",
+            "English": "the baguette",
+            "Rōmanji": "Hashi",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "les frite",
+            "English": "French fries",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "les fruit",
+            "English": "the fruit",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Fruit",
+            "Type": false
+        },
+        {
+            "Francais": "les gens",
+            "English": "people",
+            "Rōmanji": "hito",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "les magasin et les restaurant",
+            "English": "stores and restaurants",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "les nouille sautté",
+            "English": "noodles",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Les Parents",
+            "English": "The Parents",
+            "Rōmanji": "Ryooshin",
+            "Kanji": "両親",
+            "Kana": "りょうしん",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "les pates",
+            "English": "pasta",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "les plat",
+            "English": "the dishes",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Dishies",
+            "Type": false
+        },
+        {
+            "Francais": "les prix",
+            "English": "the prices",
+            "Rōmanji": "Bukka",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Les ski",
+            "English": "The skis",
+            "Rōmanji": "sukii",
+            "Kanji": "スキー",
+            "Kana": "すきー",
+            "Label": "sport",
+            "Type": false
+        },
+        {
+            "Francais": "lire",
+            "English": "read",
+            "Rōmanji": "yomimasu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "lit",
+            "English": "bed",
+            "Rōmanji": "Beddo",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "livre",
+            "English": "Book",
+            "Rōmanji": "hon",
+            "Kanji": "本",
+            "Kana": "ほん",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "l’assiette",
+            "English": "the plate",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "kitchen utensil",
+            "Type": false
+        },
+        {
+            "Francais": "l’eau chaude",
+            "English": "the hot water",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Drink",
+            "Type": false
+        },
+        {
+            "Francais": "l’oignon",
+            "English": "the onion",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food, Vegetable",
+            "Type": false
+        },
+        {
+            "Francais": "L’oiseau",
+            "English": "The bird",
+            "Rōmanji": "Tori",
+            "Kanji": "鳥",
+            "Kana": "とり",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "L’or",
+            "English": "Gold",
+            "Rōmanji": "Kin",
+            "Kanji": "金",
+            "Kana": "きん",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "machine",
+            "English": "machine",
+            "Rōmanji": "kikai",
+            "Kanji": "機械",
+            "Kana": "きかい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "magazine",
+            "English": "magazine",
+            "Rōmanji": "zasshi",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "maison",
+            "English": "home",
+            "Rōmanji": "ie",
+            "Kanji": "家",
+            "Kana": "いえ",
+            "Label": "place",
+            "Type": false
+        },
+        {
+            "Francais": "malade",
+            "English": "sick",
+            "Rōmanji": "Byooki",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "mandarine",
+            "English": "mandarin orange",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Fruit",
+            "Type": false
+        },
+        {
+            "Francais": "Manga",
+            "English": "Manga",
+            "Rōmanji": "manga",
+            "Kanji": "漫画",
+            "Kana": "まんが",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "manger",
+            "English": "eat",
+            "Rōmanji": "taberu",
+            "Kanji": "食べる",
+            "Kana": "たべる",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Mari / Epoux",
+            "English": "Husband",
+            "Rōmanji": "Otto",
+            "Kanji": "夫",
+            "Kana": "おっと",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "Mari / Epoux",
+            "English": "Husband",
+            "Rōmanji": "Goshujin",
+            "Kanji": "御主人",
+            "Kana": "ごしゅじん",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "Matin",
+            "English": "morning",
+            "Rōmanji": "asa",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "mauvais / insipide",
+            "English": "bad / tasteless",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "medecin",
+            "English": "doctor",
+            "Rōmanji": "ishya",
+            "Kanji": "医者",
+            "Kana": "いしゃ",
+            "Label": "Works",
+            "Type": false
+        },
+        {
+            "Francais": "merci beaucoup",
+            "English": "thank you very much",
+            "Rōmanji": "arigatou gozaimasu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "merci familier, de rien",
+            "English": "thank you familiar, you're welcome",
+            "Rōmanji": "doomo",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "mes petits enfants",
+            "English": "my little children",
+            "Rōmanji": "mago",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Familly",
+            "Type": false
+        },
+        {
+            "Francais": "midi (11-13h)",
+            "English": "noon (11-13h)",
+            "Rōmanji": "hiru",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "mignon",
+            "English": "cute",
+            "Rōmanji": "kawai",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Mont Fuji",
+            "English": "Mount Fuji",
+            "Rōmanji": "Fujisan",
+            "Kanji": "富士山",
+            "Kana": "ふじさん",
+            "Label": "place",
+            "Type": false
+        },
+        {
+            "Francais": "Montagne",
+            "English": "Mountain",
+            "Rōmanji": "yama",
+            "Kanji": "山",
+            "Kana": "やま",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "montre bracelet",
+            "English": "watch bracelet",
+            "Rōmanji": "udedokei",
+            "Kanji": "腕時計",
+            "Kana": "うでどけい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "mot",
+            "English": "word",
+            "Rōmanji": "kotoba",
+            "Kanji": "言葉",
+            "Kana": "ことば",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "mourir",
+            "English": "die",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": "しぬ",
+            "Label": "verb",
+            "Type": false
+        },
+        {
+            "Francais": "Mère",
+            "English": "Mother",
+            "Rōmanji": "haha",
+            "Kanji": "母",
+            "Kana": "はは",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "Mère",
+            "English": "Mother",
+            "Rōmanji": "okaasan",
+            "Kanji": "お母さん",
+            "Kana": "おかあさん",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "natoo",
+            "English": "natoo",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "ne pas aimer / detester",
+            "English": "don't like / dislike",
+            "Rōmanji": "kirai",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Neige",
+            "English": "Snow",
+            "Rōmanji": "yuki",
+            "Kanji": "雪",
+            "Kana": "ゆき",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Nez",
+            "English": "Nose",
+            "Rōmanji": "Hana",
+            "Kanji": "鼻",
+            "Kana": "はな",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "nom de famille",
+            "English": "Familly Name",
+            "Rōmanji": "myooji",
+            "Kanji": "名字",
+            "Kana": "みょうじ",
+            "Label": "Familly",
+            "Type": false
+        },
+        {
+            "Francais": "nombreux",
+            "English": "many",
+            "Rōmanji": "ooi",
+            "Kanji": "多い",
+            "Kana": "おおい",
+            "Label": "Adjective",
+            "Type": false
+        },
+        {
+            "Francais": "Nombreux",
+            "English": "a lot",
+            "Rōmanji": "takusan",
+            "Kanji": "沢山",
+            "Kana": "たくさん",
+            "Label": "Adjective",
+            "Type": false
+        },
+        {
+            "Francais": "nombril",
+            "English": "Navel / Umbilicus",
+            "Rōmanji": "heso",
+            "Kanji": "臍",
+            "Kana": "へそ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Non",
+            "English": "No",
+            "Rōmanji": "iya",
+            "Kanji": false,
+            "Kana": "いや",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Non",
+            "English": "No",
+            "Rōmanji": "iie",
+            "Kanji": false,
+            "Kana": "いいえ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "nori",
+            "English": "nori",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "notre clan, famille, foyer",
+            "English": "our clan, family, home",
+            "Rōmanji": "uchi",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "nous",
+            "English": "us",
+            "Rōmanji": "watashitachi",
+            "Kanji": "私達",
+            "Kana": "わたしたち",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "nouveau",
+            "English": "new",
+            "Rōmanji": "atarashii",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "nuage",
+            "English": "cloud",
+            "Rōmanji": "kumo",
+            "Kanji": "雲",
+            "Kana": "くも",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "nuit",
+            "English": "night",
+            "Rōmanji": "Yoru",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "numéro de téléphone",
+            "English": "phone number",
+            "Rōmanji": "denwabankou",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Obstacle",
+            "English": "Obstacle / Obstruction",
+            "Rōmanji": "Jama",
+            "Kanji": "邪魔",
+            "Kana": "じゃま",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Occasion (seconde main)",
+            "English": "used (second hand)",
+            "Rōmanji": "tyuuko",
+            "Kanji": "中古",
+            "Kana": "ちゅうこ",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "oeuf",
+            "English": "egg",
+            "Rōmanji": "tamago",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "ombre",
+            "English": "shadow",
+            "Rōmanji": "kage",
+            "Kanji": "影",
+            "Kana": "かげ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "omnibus",
+            "English": "omnibus",
+            "Rōmanji": "futsuu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "on est de retour",
+            "English": "we are back",
+            "Rōmanji": "tadaima",
+            "Kanji": false,
+            "Kana": "ただいま",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "Oncle",
+            "English": "Uncle",
+            "Rōmanji": "ojisan",
+            "Kanji": "叔父さん",
+            "Kana": "おじさん",
+            "Label": "Familly",
+            "Type": false
+        },
+        {
+            "Francais": "onigiri",
+            "English": "onigiri",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "orange",
+            "English": "orange",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Fruit",
+            "Type": false
+        },
+        {
+            "Francais": "oreille",
+            "English": "ear",
+            "Rōmanji": "mimi",
+            "Kanji": "耳",
+            "Kana": "みみ",
+            "Label": "Body part",
+            "Type": false
+        },
+        {
+            "Francais": "osteophate",
+            "English": "osteopath",
+            "Rōmanji": "Sekkotsui",
+            "Kanji": "接骨医",
+            "Kana": "接骨医",
+            "Label": "Works",
+            "Type": false
+        },
+        {
+            "Francais": "ou bien",
+            "English": "orange",
+            "Rōmanji": "Toka",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "ou habiter vous?",
+            "English": "where are you living?",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "Oui",
+            "English": "Yes",
+            "Rōmanji": "ee",
+            "Kanji": false,
+            "Kana": "ええ",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "Oui",
+            "English": "Yes",
+            "Rōmanji": "hai",
+            "Kanji": false,
+            "Kana": "はい",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "où ?",
+            "English": "Where",
+            "Rōmanji": "doko",
+            "Kanji": "何処",
+            "Kana": "どこ",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "pain",
+            "English": "bread",
+            "Rōmanji": "Pan",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "papier",
+            "English": "Paper",
+            "Rōmanji": "kami",
+            "Kanji": "紙",
+            "Kana": "かみ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Par ici",
+            "English": "over here",
+            "Rōmanji": "Kochira",
+            "Kanji": "此方",
+            "Kana": "こちら",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "parapluie",
+            "English": "umbrella",
+            "Rōmanji": "kasa",
+            "Kanji": "傘",
+            "Kana": "かさ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "pardon, désolé, attirer l'attention",
+            "English": "sorry, sorry, draw attention",
+            "Rōmanji": "sumimasen",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "parents",
+            "English": "parents",
+            "Rōmanji": "ryooshin",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Familly",
+            "Type": false
+        },
+        {
+            "Francais": "paresseux",
+            "English": "lazy",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Adjective",
+            "Type": false
+        },
+        {
+            "Francais": "paresseux",
+            "English": "sloth",
+            "Rōmanji": "namakemono",
+            "Kanji": false,
+            "Kana": "なまけもの",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "parler",
+            "English": "speak",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": "あなす",
+            "Label": "verb",
+            "Type": false
+        },
+        {
+            "Francais": "pas  vraiment / pas beaucoup",
+            "English": "not really / not much",
+            "Rōmanji": "amari",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "Pas dutout",
+            "English": "Not at all",
+            "Rōmanji": "Zenzen",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Passage (lieu)",
+            "English": "passing (Location)",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Passer",
+            "English": "spent",
+            "Rōmanji": "tooru",
+            "Kanji": "通る",
+            "Kana": "とおる",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "pasteque",
+            "English": "watermelon",
+            "Rōmanji": "suika",
+            "Kanji": "西瓜",
+            "Kana": "すいか",
+            "Label": "Fruit",
+            "Type": false
+        },
+        {
+            "Francais": "Patience, Persévérance",
+            "English": "Patience, Perseverance",
+            "Rōmanji": "nintai",
+            "Kanji": "忍耐",
+            "Kana": "にんたい",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "penser",
+            "English": "think",
+            "Rōmanji": "omou",
+            "Kanji": "思う",
+            "Kana": "おもう",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Petit enfant",
+            "English": "Small child",
+            "Rōmanji": "Mago",
+            "Kanji": "孫",
+            "Kana": "まご",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "petit, bas",
+            "English": "small, low",
+            "Rōmanji": "Chiisai",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Peu",
+            "English": "Little",
+            "Rōmanji": "Sukoshi",
+            "Kanji": "少し",
+            "Kana": "すこし",
+            "Label": "Adjective",
+            "Type": false
+        },
+        {
+            "Francais": "pied",
+            "English": "foot",
+            "Rōmanji": "ashi",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "pigeon / Colombe",
+            "English": "pigeon / Dove",
+            "Rōmanji": "hato",
+            "Kanji": "鳩",
+            "Kana": "はと",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "pleuvoir",
+            "English": "rainning",
+            "Rōmanji": "Furimasu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "pluie",
+            "English": "rain",
+            "Rōmanji": "ame",
+            "Kanji": "雨",
+            "Kana": "あめ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Poisson Rouge",
+            "English": "goldfish",
+            "Rōmanji": "Kingyo",
+            "Kanji": "金魚",
+            "Kana": "きんぎょ",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "pomme",
+            "English": "apple",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food, Fruit",
+            "Type": false
+        },
+        {
+            "Francais": "pomme de terre",
+            "English": "potato",
+            "Rōmanji": "Jagaimo",
+            "Kanji": "じゃが芋",
+            "Kana": "じゃがいも",
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "Prendre",
+            "English": "Take",
+            "Rōmanji": "toru",
+            "Kanji": "取る",
+            "Kana": "とる",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "prix",
+            "English": "prix",
+            "Rōmanji": "kakaku",
+            "Kanji": "価格",
+            "Kana": "かかく",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "professeur",
+            "English": "teacher",
+            "Rōmanji": "sensei",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "professeur",
+            "English": "teacher",
+            "Rōmanji": "kyooshi",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Présenté / Introduire",
+            "English": "Presented / Introduce",
+            "Rōmanji": "Shokaisuru",
+            "Kanji": "紹介する",
+            "Kana": "しょうかいする",
+            "Label": "verb",
+            "Type": false
+        },
+        {
+            "Francais": "Père",
+            "English": "Father",
+            "Rōmanji": "Otoosan",
+            "Kanji": "おとうさん",
+            "Kana": "おとうさん",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "Père",
+            "English": "Father",
+            "Rōmanji": "Chichi",
+            "Kanji": "父",
+            "Kana": "ちち",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "pêche (fruit)",
+            "English": "peach (Fruit)",
+            "Rōmanji": "Momo",
+            "Kanji": "桃",
+            "Kana": "もも",
+            "Label": "Fruit",
+            "Type": false
+        },
+        {
+            "Francais": "pêcher (activité)",
+            "English": "fishing",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "verb",
+            "Type": false
+        },
+        {
+            "Francais": "Qu'est-ce que ceci",
+            "English": "what is this ?",
+            "Rōmanji": "Kore wa nan desu ka",
+            "Kanji": "これは何ですか",
+            "Kana": "これはなんですか",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "Quatre personnes",
+            "English": "four poeple",
+            "Rōmanji": "yo nin",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Counting",
+            "Type": false
+        },
+        {
+            "Francais": "que buvez vous?",
+            "English": "what did you drink ?",
+            "Rōmanji": "nani ho nomimasuka",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Que cette année soit bienveillante",
+            "English": "May this year be a benevolent one",
+            "Rōmanji": "Kotoshimo Yoroshiku Onegai (Shimasu / Itashimasu)",
+            "Kanji": "今年もよろしくお願い(します / いたします)",
+            "Kana": "ことしもよろしくおねがい(します / いたします)",
+            "Label": "New Year",
+            "Type": false,
+            "Some Notes\r": "(En Janvier - Apres Nouvel Ans)\r"
+        },
+        {
+            "Francais": "que manger vous?",
+            "English": "what did you eat ?",
+            "Rōmanji": "nani ho tabemasuka",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Quel ages a tu ?",
+            "English": "How old are you?",
+            "Rōmanji": "ikutsu desuka ",
+            "Kanji": false,
+            "Kana": "いくつですか",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "Quel ages a tu ?",
+            "English": "How old are you?",
+            "Rōmanji": "nan sai desuka ",
+            "Kanji": "何歳ですか",
+            "Kana": "なんさいですか",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "Qui ?",
+            "English": "who ?",
+            "Rōmanji": "Dare / Donata",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Asking Word",
+            "Type": false
+        },
+        {
+            "Francais": "quoi ?",
+            "English": "What?",
+            "Rōmanji": "nani",
+            "Kanji": "何",
+            "Kana": "なに",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "raisin",
+            "English": "gapre",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Fruit",
+            "Type": false
+        },
+        {
+            "Francais": "ramen",
+            "English": "ramen",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "rapide / vite / Tot le matin",
+            "English": "fast / quick / Tot in the morning",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "raton-laveur / Tanuki",
+            "English": "raccoon",
+            "Rōmanji": "tanuki",
+            "Kanji": "狸",
+            "Kana": "たぬき",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "ravi de faire votre connaissance",
+            "English": "pleased to meet you",
+            "Rōmanji": "Yoroshiku onegaishimasu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "recevoir, venir",
+            "English": "to receive, to come",
+            "Rōmanji": "Kuru, kimasen deshita",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "respirer",
+            "English": "breath",
+            "Rōmanji": "suu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "ressembler a",
+            "English": "look like",
+            "Rōmanji": "ni nite imasu ne",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "reve",
+            "English": "dream",
+            "Rōmanji": "yume",
+            "Kanji": "夢",
+            "Kana": "ゆめ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "rinocerosse",
+            "English": "rinoceros",
+            "Rōmanji": "sai",
+            "Kanji": "サイ",
+            "Kana": "さい",
+            "Label": "Animals",
+            "Type": false
+        },
+        {
+            "Francais": "riz crû",
+            "English": "rice",
+            "Rōmanji": "kome",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "riz cuit",
+            "English": "cooked rice",
+            "Rōmanji": "gohan",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "robot",
+            "English": "robot",
+            "Rōmanji": "robotto",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "rouge",
+            "English": "red",
+            "Rōmanji": "aka",
+            "Kanji": "赤",
+            "Kana": "あか",
+            "Label": "colors",
+            "Type": false
+        },
+        {
+            "Francais": "réponse, retour",
+            "English": "response, return",
+            "Rōmanji": "Henji",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "réveil horloge",
+            "English": "alarm clock",
+            "Rōmanji": "mezamashidokei",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "salé",
+            "English": "salty",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "sashimi",
+            "English": "sashimi",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "fish",
+            "Type": false
+        },
+        {
+            "Francais": "sauce soja",
+            "English": "soy sauce",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "saumon",
+            "English": "salmon",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "science",
+            "English": "science",
+            "Rōmanji": "kagaku",
+            "Kanji": "科学",
+            "Kana": "かがく",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Se deteriorer",
+            "English": "Deterioration",
+            "Rōmanji": "akkasuru",
+            "Kanji": "悪化する",
+            "Kana": "あっかする",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "se reposer",
+            "English": "take a rest",
+            "Rōmanji": "yasumu",
+            "Kanji": "休む",
+            "Kana": "やすむ",
+            "Label": "verb",
+            "Type": false
+        },
+        {
+            "Francais": "sel",
+            "English": "salt",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "sept (7)",
+            "English": "Seven",
+            "Rōmanji": "nana",
+            "Kanji": "七",
+            "Kana": "なな",
+            "Label": "Number",
+            "Type": false
+        },
+        {
+            "Francais": "Six personnes",
+            "English": "six poeple",
+            "Rōmanji": "roku nin",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Counting",
+            "Type": false
+        },
+        {
+            "Francais": "Skinkansen",
+            "English": "Skinkansen",
+            "Rōmanji": "Shinkansen",
+            "Kanji": "新幹線",
+            "Kana": "しんかんせん",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "soba",
+            "English": "soba",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Soeur ainée",
+            "English": "Older sister",
+            "Rōmanji": "oneesan",
+            "Kanji": "お姉さん",
+            "Kana": "おねえさん",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "Soeur ainée",
+            "English": "Older sister",
+            "Rōmanji": "ane",
+            "Kanji": "姉",
+            "Kana": "あね",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "Soeur cadette",
+            "English": "Younger sister",
+            "Rōmanji": "imooto",
+            "Kanji": "妹",
+            "Kana": "いもうと",
+            "Label": "Familly",
+            "Type": "Familiar"
+        },
+        {
+            "Francais": "Soeur cadette",
+            "English": "Younger sister",
+            "Rōmanji": "imootosan",
+            "Kanji": "妹さん",
+            "Kana": "いもうとさん",
+            "Label": "Familly",
+            "Type": "Polite"
+        },
+        {
+            "Francais": "soi-mème",
+            "English": "oneself",
+            "Rōmanji": "jibun",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "souffler",
+            "English": "blow",
+            "Rōmanji": "Fukimasu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Souvent",
+            "English": "Often",
+            "Rōmanji": "Yoku",
+            "Kanji": false,
+            "Kana": "よく",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "soyez attentif",
+            "English": "be careful",
+            "Rōmanji": "ki o tsukemashou",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "spaghettis",
+            "English": "spaghetti",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "station, gare",
+            "English": "A Station",
+            "Rōmanji": "eki",
+            "Kanji": "駅",
+            "Kana": "えき",
+            "Label": "place",
+            "Type": false
+        },
+        {
+            "Francais": "steak",
+            "English": "steak",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "meat",
+            "Type": false
+        },
+        {
+            "Francais": "stop",
+            "English": "Stop",
+            "Rōmanji": "yameru",
+            "Kanji": "止める",
+            "Kana": "やめる",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "subordonné",
+            "English": "subordinate",
+            "Rōmanji": "Buka",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "sucre",
+            "English": "sugar",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "sucré / doux",
+            "English": "sweet / mild",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "suicide honorifique",
+            "English": "honorary suicide",
+            "Rōmanji": "harakiri",
+            "Kanji": "腹切り",
+            "Kana": "はらきり",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Sushi",
+            "English": "Sushi",
+            "Rōmanji": "sushi",
+            "Kanji": "寿司",
+            "Kana": "すし",
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "table",
+            "English": "table",
+            "Rōmanji": "Teeburu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "Tante",
+            "English": "Aunt",
+            "Rōmanji": "obasan",
+            "Kanji": "叔母さん",
+            "Kana": "おばさん",
+            "Label": "Familly",
+            "Type": false
+        },
+        {
+            "Francais": "tempura",
+            "English": "tempura",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "thé vert",
+            "English": "green tea",
+            "Rōmanji": "ocha",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Drink",
+            "Type": false
+        },
+        {
+            "Francais": "tofu",
+            "English": "tofu",
+            "Rōmanji": "toufu",
+            "Kanji": "豆腐",
+            "Kana": "とうふ",
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "toilettes",
+            "English": "toilet",
+            "Rōmanji": "toire",
+            "Kanji": "トイレ",
+            "Kana": "といれ",
+            "Label": "place",
+            "Type": false
+        },
+        {
+            "Francais": "tomate",
+            "English": "tomato",
+            "Rōmanji": "tomato",
+            "Kanji": "トマト",
+            "Kana": "とまと",
+            "Label": "Food, Vegetable",
+            "Type": false
+        },
+        {
+            "Francais": "tomber",
+            "English": "fall",
+            "Rōmanji": "Oshiru",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "toujours",
+            "English": "Always",
+            "Rōmanji": "itsumo",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "train a vapeur",
+            "English": "A Steam Train",
+            "Rōmanji": "kisha",
+            "Kanji": "汽車",
+            "Kana": "きしゃ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "trois personnes",
+            "English": "three poeple",
+            "Rōmanji": "san nin",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Counting",
+            "Type": false
+        },
+        {
+            "Francais": "Trop / Tres",
+            "English": "Too Mush",
+            "Rōmanji": "amari",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "téléphone",
+            "English": "A Phone",
+            "Rōmanji": "denwa",
+            "Kanji": "電話",
+            "Kana": "でんわ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "télévision",
+            "English": "television",
+            "Rōmanji": "Terebi",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "udon",
+            "English": "udon",
+            "Rōmanji": "udon",
+            "Kanji": false,
+            "Kana": "うどん",
+            "Label": "Dishies",
+            "Type": false
+        },
+        {
+            "Francais": "un arc a fleche",
+            "English": "an arrow bow",
+            "Rōmanji": "yumiya",
+            "Kanji": "弓矢",
+            "Kana": "ゆみや",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "un bonbon",
+            "English": "A candy",
+            "Rōmanji": "ame",
+            "Kanji": "飴",
+            "Kana": "あめ",
+            "Label": "Candy, Food",
+            "Type": false
+        },
+        {
+            "Francais": "un cadeau / un souvenir",
+            "English": "a gift",
+            "Rōmanji": "omiyage",
+            "Kanji": false,
+            "Kana": "おみやげ",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "un chinois",
+            "English": "a Chinese person",
+            "Rōmanji": "chuugokujin",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Nationality",
+            "Type": false
+        },
+        {
+            "Francais": "un Eleve",
+            "English": "A Student",
+            "Rōmanji": "seito",
+            "Kanji": "生徒",
+            "Kana": "せいと",
+            "Label": "Works",
+            "Type": false
+        },
+        {
+            "Francais": "Un Mots",
+            "English": "A word",
+            "Rōmanji": "kotoba",
+            "Kanji": "言葉",
+            "Kana": "ことば",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "une Bonne journée",
+            "English": "A good day",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": "いい日でした",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "une chose / un objet",
+            "English": "An Items",
+            "Rōmanji": "mono",
+            "Kanji": "物",
+            "Kana": "もの",
+            "Label": "Works",
+            "Type": false
+        },
+        {
+            "Francais": "une cuisiniere",
+            "English": "a cooker",
+            "Rōmanji": "konro",
+            "Kanji": "焜炉 / コンロ",
+            "Kana": "こんろ",
+            "Label": "kitchen utensil",
+            "Type": false
+        },
+        {
+            "Francais": "une personne",
+            "English": "Poeple",
+            "Rōmanji": "hito",
+            "Kanji": "人",
+            "Kana": "ひと",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "une photo",
+            "English": "Picture",
+            "Rōmanji": "shashin",
+            "Kanji": "写真",
+            "Kana": "しゃしん",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "viande",
+            "English": "Meat",
+            "Rōmanji": "niku",
+            "Kanji": "肉",
+            "Kana": "にく",
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "viande de boeuf",
+            "English": "beef meat",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Food, meat",
+            "Type": false
+        },
+        {
+            "Francais": "viande de porc",
+            "English": "pork meat",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "meat",
+            "Type": false
+        },
+        {
+            "Francais": "Vieil Homme",
+            "English": "Old man",
+            "Rōmanji": "ojiisan",
+            "Kanji": "お爺さん",
+            "Kana": "おじいさん",
+            "Label": "Familly",
+            "Type": false
+        },
+        {
+            "Francais": "Vietnam",
+            "English": "Vietnam",
+            "Rōmanji": "Betonamu",
+            "Kanji": "ベトナム",
+            "Kana": "べとなむ",
+            "Label": "country",
+            "Type": false
+        },
+        {
+            "Francais": "visage",
+            "English": "face",
+            "Rōmanji": "kao",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "Body part",
+            "Type": false
+        },
+        {
+            "Francais": "Voila (s'il vous plais)",
+            "English": "You’re Welcom",
+            "Rōmanji": "Dozo",
+            "Kanji": false,
+            "Kana": "どうぞ",
+            "Label": "Expression",
+            "Type": false
+        },
+        {
+            "Francais": "voir (verbe)",
+            "English": "See",
+            "Rōmanji": "Miru",
+            "Kanji": "見る",
+            "Kana": "みる",
+            "Label": "verb",
+            "Type": false
+        },
+        {
+            "Francais": "voiture",
+            "English": "Car",
+            "Rōmanji": "kuruma",
+            "Kanji": "車",
+            "Kana": "くるま",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "volaillle",
+            "English": "poultry",
+            "Rōmanji": false,
+            "Kanji": false,
+            "Kana": false,
+            "Label": "meat",
+            "Type": false
+        },
+        {
+            "Francais": "wasabi",
+            "English": "wasabi",
+            "Rōmanji": "wasabi",
+            "Kanji": "山葵",
+            "Kana": "わさび",
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "yaourt",
+            "English": "yogurt",
+            "Rōmanji": "yoguruto",
+            "Kanji": "ヨーグルト",
+            "Kana": "よーぐると",
+            "Label": "Food",
+            "Type": false
+        },
+        {
+            "Francais": "à demain",
+            "English": "see you tomorrow",
+            "Rōmanji": "mata ashita",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "à la prochaine",
+            "English": "see you next time",
+            "Rōmanji": "mata ne",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "à la semaine prochaine",
+            "English": "see you next week",
+            "Rōmanji": "mata raishuu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "à nouveau, encore",
+            "English": "again, again",
+            "Rōmanji": "mata",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "à suivre, à continuer",
+            "English": "to follow, to continue",
+            "Rōmanji": "tsuzuku",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "écouter",
+            "English": "listen to",
+            "Rōmanji": "kiku",
+            "Kanji": false,
+            "Kana": false,
+            "Label": "verb",
+            "Type": false
+        },
+        {
+            "Francais": "écrire",
+            "English": "write",
+            "Rōmanji": "kaku, kakimasu",
+            "Kanji": "書く、書きます",
+            "Kana": "かく、かきます",
+            "Label": "verb",
+            "Type": false
+        },
+        {
+            "Francais": "étagère",
+            "English": "shelf",
+            "Rōmanji": "tana",
+            "Kanji": "棚",
+            "Kana": "たな",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "était",
+            "English": "was",
+            "Rōmanji": "Deshita",
+            "Kanji": false,
+            "Kana": "でした",
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "étudiant",
+            "English": "student",
+            "Rōmanji": "Gakusei",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        },
+        {
+            "Francais": "être capable de",
+            "English": "be able to",
+            "Rōmanji": "dekimasu",
+            "Kanji": false,
+            "Kana": false,
+            "Label": false,
+            "Type": false
+        }
+    ]
+}

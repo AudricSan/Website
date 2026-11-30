@@ -1,0 +1,17 @@
+form {
+  align-items: center;
+  zoom: 200%;
+}
+form p {
+  display: flex;
+  flex-direction: column;
+}
+form p:last-child {
+  flex-direction: row;
+}
+form p input[type=checkbox] {
+  margin-top: 0.8em;
+  margin-left: 1em;
+  align-self: center;
+  background-color: red;
+}/*# sourceMappingURL=index.css.map */

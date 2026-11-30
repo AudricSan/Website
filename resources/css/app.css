@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-display: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+
+    --color-bg: #fffaf2;
+    --color-surface: #ffffff;
+    --color-ink: #1f1a17;
+    --color-muted: #6b6058;
+    --color-line: #eadfce;
+    --color-peach: #ff8a65;
+    --color-peach-soft: #fff1ec;
+    --color-mint: #7bc8a4;
+    --color-mint-soft: #eef8f3;
+    --color-sun: #ffd166;
+    --color-sun-soft: #fff8e3;
+    --color-sky: #84b6f4;
+    --color-sky-soft: #eef5ff;
+    --color-accent: #e06245;
+}
+
+@layer base {
+    :root { color-scheme: light; }
+    html { scroll-behavior: smooth; }
+    body { @apply bg-bg text-ink font-sans antialiased; }
+    ::selection { background: var(--color-sun); color: var(--color-ink); }
+    a, button, input, textarea { @apply focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-accent; }
+}
+
+@layer components {
+    .container-site { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+    .section-site { @apply py-16 sm:py-24; }
+    .display-font { font-family: var(--font-display); letter-spacing: -0.03em; }
+    .eyebrow { @apply inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-muted; }
+    .tile { @apply bg-surface border border-line rounded-[28px] p-7 sm:p-8; }
+    .btn-primary { @apply inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-bold text-white transition hover:opacity-90; }
+    .btn-ghost { @apply inline-flex items-center gap-2 rounded-full border border-line bg-white px-6 py-3 text-sm font-bold text-ink transition hover:border-ink/20; }
+    .field-input { @apply w-full rounded-2xl border border-line bg-white px-4 py-3 text-ink placeholder:text-muted/70 focus:border-accent focus:outline-none; }
+    .field-input[aria-invalid="true"] { @apply border-accent bg-peach-soft; }
+    .tag { @apply inline-flex rounded-full border border-black/5 bg-white/70 px-3 py-1 text-xs font-bold text-ink/80; }
+    .reveal { opacity: 0; transform: translateY(12px); transition: opacity 450ms ease, transform 450ms ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .reveal, .reveal.is-visible, a, button, input, textarea { transition: none; transform: none; }
+    }
+}

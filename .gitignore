@@ -1,0 +1,42 @@
+# Dépendances
+/node_modules
+/vendor
+
+# Environnement et secrets
+.env
+.env.backup
+.env.production
+/auth.json
+
+# Build et fichiers générés
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+
+# Logs
+*.log
+
+# Tests
+.phpunit.result.cache
+/.phpunit.cache
+
+# Éditeurs et IDE
+.phpactor.json
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.vscode
+/.zed
+_ide_helper.php
+
+# Environnements locaux
+Homestead.json
+Homestead.yaml
+
+# Système
+.DS_Store
+Thumbs.db
