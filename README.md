@@ -1,58 +1,95 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Site portfolio — Audric Rosier
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Site personnel d'Audric Rosier, développeur web et designer graphique : présentation, projets, compétences, parcours et formulaire de contact.
 
-## About Laravel
+Le site est construit avec Laravel 13 (PHP 8.4), Blade, Tailwind CSS 4 et Vite. Il n'a pas de back-office : le contenu est écrit dans le code.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Pages
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+| URL            | Page                                                                                          |
+| -------------- | --------------------------------------------------------------------------------------------- |
+| `/`            | Accueil                                                                                       |
+| `/projets`     | Projets réalisés                                                                              |
+| `/technologie` | Technologies et niveaux                                                                       |
+| `/experience`  | Parcours professionnel                                                                        |
+| `/contact`     | Formulaire de contact (envoi d'un e-mail)                                                     |
+| `/versions`    | Cinq pistes de design (Manifeste, Atelier, Nuit, Carnet, Suisse) et trois variantes de Carnet |
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Les pages d'erreur (403, 404, 419, 429, 500, 503) et la page de maintenance sont personnalisées dans `resources/views/errors/` et `resources/views/maintenance.blade.php`.
 
-## Learning Laravel
+## Où modifier le contenu
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+- **Projets, technologies, expériences** : `app/Support/PortfolioData.php`.
+- **Pages et composants** : `resources/views/` (composants dans `components/`, gabarit dans `layouts/app.blade.php`).
+- **Styles et scripts** : `resources/css/app.css` et `resources/js/app.js`.
+- **Routes** : `routes/web.php`.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Prérequis
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+- PHP 8.4 avec les extensions `mbstring` et `pdo_sqlite`
+- Composer
+- Node.js 22 et npm
 
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## Installation
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+composer run setup
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Cette commande installe les dépendances, crée le fichier `.env` à partir de `.env.example`, génère la clé d'application, lance les migrations SQLite et compile les ressources.
 
-## Contributing
+Le site utilise SQLite (`database/database.sqlite`) pour les sessions, le cache et les files d'attente.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Développement
 
-## Code of Conduct
+```bash
+composer run dev   # serveur Laravel + Vite
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## Tests
 
-## Security Vulnerabilities
+```bash
+composer test
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Les tests couvrent l'accueil, le formulaire de contact et les pages d'erreur (`tests/Feature/`).
 
-## License
+## Formulaire de contact
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Le formulaire valide les champs (nom, e-mail, sujet, message) puis envoie un e-mail via `App\Mail\ContactMail`. En local, `MAIL_MAILER=log` écrit le message dans `storage/logs/` au lieu de l'envoyer. En production, renseigner les variables `MAIL_*` dans le `.env` du serveur.
+
+## Déploiement
+
+Hébergement mutualisé OVH, sans SSH. Le déploiement est automatisé par GitHub Actions :
+
+1. Toute pull request vers `main` ou `dev` lance les tests (`.github/workflows/ci.yml`).
+2. La fusion dans `main` relance les tests puis envoie les fichiers par FTP (`.github/workflows/deploy.yml`). Seuls les fichiers modifiés sont renvoyés.
+
+Le domaine pointe sur `www/`, qui n'est pas modifiable : le `.htaccess` à la racine redirige tout le trafic vers `public/`.
+
+Le secret `FTP_URL` doit exister dans les paramètres du dépôt GitHub (Settings > Secrets). Le fichier `.env` de production se gère à la main sur le serveur : il n'est jamais envoyé.
+
+## Administration du contenu
+
+L'espace `/admin` permet de modifier depuis le navigateur les projets, technologies, expériences et formations. Les modifications sont enregistrées en JSON dans `storage/app/private/content/` (ni base de données, ni envoi par le déploiement : elles survivent aux mises en ligne). « Rétablir les valeurs d'origine » supprime le fichier d'une rubrique.
+
+Configuration, dans le `.env` (local et serveur) :
+
+1. Générer le hash du mot de passe : `php -r "echo password_hash('MON_MOT_DE_PASSE', PASSWORD_BCRYPT), PHP_EOL;"`
+2. Renseigner `ADMIN_USER=mon_identifiant` et `ADMIN_PASSWORD_HASH='$2y$...'`. Le hash doit être entre apostrophes, sinon le `$` est interprété.
+
+Sans ces deux valeurs, la connexion est impossible. La connexion est limitée à 5 essais par minute.
+
+## Branches
+
+- `main` : production, déployée à chaque fusion.
+- `dev` : intégration.
+- Les autres branches (`ci/...`, etc.) passent par une pull request.
+
+## Dossier `.legacy/`
+
+Archive de l'ancienne version du site, en PHP sans framework (classes, DAO, vues). Elle n'est ni utilisée ni déployée.
+
+## Licence
+
+Code du site : tous droits réservés. Laravel est un logiciel libre sous licence MIT.
