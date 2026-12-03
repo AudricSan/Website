@@ -36,7 +36,19 @@ jobs:
     needs: tests
     runs-on: ubuntu-latest
     steps:
+      # Historique complet : nécessaire pour dater chaque fichier selon son dernier commit.
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # Un checkout date tous les fichiers du jour, ce qui force lftp à tout renvoyer.
+      # On rend à chaque fichier suivi la date de son dernier commit : seuls les fichiers
+      # modifiés depuis le dernier envoi sont alors plus récents que ceux du serveur.
+      - name: Restaurer les dates des fichiers
+        run: |
+          git ls-files -z | while IFS= read -r -d '' f; do
+            touch -d "@$(git log -1 --format=%ct -- "$f")" "$f"
+          done
 
       # PHP 8.4 : version de l'hébergement ; composer.lock exige PHP >= 8.4.1.
       - uses: shivammathur/setup-php@v2
@@ -70,8 +82,8 @@ jobs:
           set net:max-retries 3
           set cmd:fail-exit yes
           open "$FTP_URL"
-          # 1) Application : tout sauf vendor/ (petit), renvoyé à chaque fois.
-          mirror -R --verbose=1 --parallel=4 -x '(^|/)\.git[^/]*(/|$)' -x '(^|/)\.env[^/]*$' -x '^(\.claude|\.legacy|\.github|\.ai|tests|node_modules|vendor)(/|$)' -x '^resources/(js|scss)(/|$)' -x '^storage/(logs|app/backups)(/|$)' -x '^storage/framework/(cache|sessions|views)(/|$)' -x '^(public/hot|public/fonts-manifest\.dev\.json|ftp\.lftp|CLAUDE\.md|AGENTS\.md|boost\.json|\.mcp\.json|phpunit\.xml|\.phpunit\.result\.cache)$' . .
+          # 1) Application (hors vendor/) : seuls les fichiers plus récents que ceux du serveur partent.
+          mirror -R --only-newer --verbose=1 --parallel=4 -x '(^|/)\.git[^/]*(/|$)' -x '(^|/)\.env[^/]*$' -x '^(\.claude|\.legacy|\.github|\.ai|tests|node_modules|vendor)(/|$)' -x '^resources/(js|scss)(/|$)' -x '^storage/(logs|app/backups)(/|$)' -x '^storage/framework/(cache|sessions|views)(/|$)' -x '^(public/hot|public/fonts-manifest\.dev\.json|ftp\.lftp|CLAUDE\.md|AGENTS\.md|boost\.json|\.mcp\.json|phpunit\.xml|\.phpunit\.result\.cache)$' . .
           # 2) vendor/ (milliers de fichiers) : comparé à la taille seulement, donc seuls les fichiers changés repartent.
           mirror -R --verbose=1 --parallel=8 --ignore-time -x '(^|/)\.git[^/]*(/|$)' -x '^composer(/|$)' -x '^autoload\.php$' vendor vendor
           # 3) Autoload de Composer : toujours renvoyé en entier. Ses fichiers gardent la même taille
