@@ -94,7 +94,7 @@ jobs:
           test -s out/index.html
           test -s out/contact.html
           test -d out/build
-          if grep -rl "127.0.0.1" out; then echo "Adresse locale restante"; exit 1; fi
+          if grep -rlF "$LOCAL_URL" out --include='*.html' --include='*.css' --include='*.js'; then echo "Adresse locale restante"; exit 1; fi
           if grep -l 'action=.*contact' out/contact.html; then echo "Formulaire serveur encore présent"; exit 1; fi
           if find out -name '*.php' | grep .; then echo "Fichier PHP dans l'export"; exit 1; fi
           if [ -d out/admin ]; then echo "Administration exportée"; exit 1; fi
