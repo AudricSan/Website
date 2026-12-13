@@ -43,8 +43,12 @@
                     <script>document.getElementById('form-errors')?.focus();</script>
                 @endif
 
-                <form action="{{ route('contact.submit') }}" method="POST" class="tile reveal space-y-5">
-                    @csrf
+                @if (config('site.static'))
+                    <form id="contact-form" data-mailto="{{ config('site.contact_email') }}" class="tile reveal space-y-5">
+                @else
+                    <form action="{{ route('contact.submit') }}" method="POST" class="tile reveal space-y-5">
+                        @csrf
+                @endif
                     <div class="grid gap-5 sm:grid-cols-2">
                         <div>
                             <label for="name" class="mb-2 block text-sm font-bold text-ink">Nom</label>
@@ -68,7 +72,23 @@
                         @error('message') <p id="message-error" class="mt-2 text-sm font-bold text-accent" role="alert">{{ $message }}</p> @enderror
                     </div>
                     <button type="submit" class="btn-primary">Envoyer le message</button>
+                    @if (config('site.static'))
+                        <p class="text-sm text-muted">Le bouton ouvre votre messagerie avec le message prérempli.</p>
+                    @endif
                 </form>
+                @if (config('site.static'))
+                    <script>
+                        document.getElementById('contact-form')?.addEventListener('submit', (event) => {
+                            event.preventDefault();
+                            const form = event.currentTarget;
+                            const value = (name) => form.elements[name].value.trim();
+                            const body = `${value('message')}\n\n${value('name')} <${value('email')}>`;
+                            window.location.href = `mailto:${form.dataset.mailto}`
+                                + `?subject=${encodeURIComponent(value('subject'))}`
+                                + `&body=${encodeURIComponent(body)}`;
+                        });
+                    </script>
+                @endif
             </div>
         </div>
     </section>

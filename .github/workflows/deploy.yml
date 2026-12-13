@@ -1,12 +1,11 @@
-name: Déploiement
+name: Déploiement OVH (ancien, manuel uniquement)
 
 # Livraison par FTP vers l'hébergement mutualisé OVH (pas de SSH sur l'offre Perso).
 # Déclenché à chaque fusion d'une PR dans `main` (push sur main) ou à la main. Secret à créer dans GitHub (Settings > Secrets) :
 # FTP_URL (ex. ftp://login:motdepasse@ftp.clusterXXX.hosting.ovh.net/www/).
 # Le domaine pointe sur www/ (non modifiable) : le .htaccess à la racine redirige tout vers public/.
+# Remplacé par pages.yml (GitHub Pages). Gardé pour un envoi manuel tant que l'hébergement OVH existe.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 concurrency:

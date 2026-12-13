@@ -1,0 +1,114 @@
+name: Site statique sur GitHub Pages
+
+# Lance l'application Laravel dans GitHub Actions, enregistre chaque page en HTML,
+# puis publie le résultat sur GitHub Pages. L'administration n'est pas exportée.
+# Réglage à faire une fois : Settings > Pages > Source : « GitHub Actions ».
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  SITE_URL: https://audricrosier.be
+  LOCAL_URL: http://127.0.0.1:8000
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # composer.lock exige PHP >= 8.4.1.
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: mbstring
+          coverage: none
+
+      - run: composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader --no-progress
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci && npm run build
+
+      - name: Préparer l'environnement d'export
+        run: |
+          cp .env.example .env
+          php artisan key:generate --force
+          {
+            echo "APP_ENV=production"
+            echo "APP_DEBUG=false"
+            echo "APP_URL=$SITE_URL"
+            echo "SESSION_DRIVER=array"
+            echo "CACHE_STORE=array"
+            echo "ADMIN_DEFAULT_CREDENTIALS=false"
+            echo "STATIC_SITE=true"
+          } >> .env
+          # Contenu modifié depuis l'administration (voir content/README.md).
+          mkdir -p storage/app/private/content
+          for f in content/*.json; do
+            [ -e "$f" ] || continue
+            [ "$(basename "$f")" = "admin.json" ] && { echo "admin.json refusé"; exit 1; }
+            cp "$f" storage/app/private/content/
+          done
+
+      - name: Exporter les pages
+        run: |
+          php artisan serve --host=127.0.0.1 --port=8000 > serve.log 2>&1 &
+          for i in $(seq 1 30); do curl -fs "$LOCAL_URL/" > /dev/null && break; sleep 1; done
+
+          mkdir -p out
+          # Liste des pages publiques (routes/web.php), sans /admin.
+          pages="/ /projets /technologie /experience /contact /versions"
+          for v in v1 v2 v3 v4 v4a v4b v4c v5; do pages="$pages /versions/$v"; done
+
+          for p in $pages; do
+            if [ "$p" = "/" ]; then file=out/index.html; else file="out${p}.html"; fi
+            mkdir -p "$(dirname "$file")"
+            curl -fsS "$LOCAL_URL$p" -o "$file"
+          done
+          # Page d'erreur : GitHub Pages sert 404.html pour toute adresse inconnue.
+          curl -sS "$LOCAL_URL/page-introuvable-404" -o out/404.html
+
+          # Fichiers publics : build Vite, images, favicons, robots.txt (pas index.php ni .htaccess).
+          rsync -a --exclude index.php --exclude .htaccess --exclude storage --exclude hot public/ out/
+          touch out/.nojekyll
+
+          # Adresses locales remplacées par le vrai domaine.
+          grep -rl "$LOCAL_URL" out --include='*.html' --include='*.css' --include='*.js' | xargs -r sed -i "s#$LOCAL_URL#$SITE_URL#g"
+
+      - name: Vérifier l'export
+        run: |
+          test -s out/index.html
+          test -s out/contact.html
+          test -d out/build
+          if grep -rl "127.0.0.1" out; then echo "Adresse locale restante"; exit 1; fi
+          if grep -l 'action=.*contact' out/contact.html; then echo "Formulaire serveur encore présent"; exit 1; fi
+          if find out -name '*.php' | grep .; then echo "Fichier PHP dans l'export"; exit 1; fi
+          if [ -d out/admin ]; then echo "Administration exportée"; exit 1; fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
