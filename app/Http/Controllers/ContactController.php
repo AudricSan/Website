@@ -3,8 +3,9 @@
 namespace App\Http\Controllers;
 
 use App\Mail\ContactMail;
-use Carbon\Carbon;
+use App\Support\Locale;
 use Illuminate\Contracts\View\View;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Mail;
 
@@ -16,17 +17,17 @@ class ContactController extends Controller
     public function show(): View
     {
         return view('contact', [
-            'title' => 'Contact — Audric Rosier',
-            'description' => 'Contactez Audric Rosier, développeur web et designer graphique, pour vos projets web.',
+            'title' => __('Contact — Audric Rosier'),
+            'description' => __('Contactez Audric Rosier, développeur web et designer graphique, pour vos projets web.'),
         ]);
     }
 
     /**
      * Traite le formulaire de contact.
      *
-     * @param array<string, mixed> $data
+     * @param  array<string, mixed>  $data
      */
-    public function submit(Request $request): \Illuminate\Http\RedirectResponse
+    public function submit(Request $request): RedirectResponse
     {
         $validated = $request->validate([
             'name' => ['required', 'string', 'max:255'],
@@ -41,10 +42,10 @@ class ContactController extends Controller
         $contact->subject = $validated['subject'];
         $contact->message = $validated['message'];
 
-        Mail::to('audricrosier@gmail.com')->send($contact);
+        Mail::to(config('site.contact_email'))->send($contact);
 
         return redirect()
-            ->route('contact')
-            ->with('status', 'Merci pour votre message, je vous répondrai très vite.');
+            ->to(Locale::route('contact'))
+            ->with('status', __('Merci pour votre message, je vous répondrai très vite.'));
     }
 }

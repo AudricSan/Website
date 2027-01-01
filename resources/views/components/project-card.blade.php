@@ -12,8 +12,8 @@
         @endforeach
     </div>
     <a href="{{ $project['url'] }}" target="_blank" rel="noopener noreferrer" class="mt-8 inline-flex items-center gap-2 text-sm font-bold text-ink transition hover:text-accent">
-        {{ str_contains($project['url'], 'github.com') ? 'Voir le code' : 'Visiter le site' }}
+        {{ str_contains($project['url'], 'github.com') ? __('Voir le code') : __('Visiter le site') }}
         <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-        <span class="sr-only">(nouvel onglet)</span>
+        <span class="sr-only">{{ __('(nouvel onglet)') }}</span>
     </a>
 </article>

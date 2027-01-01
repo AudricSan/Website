@@ -22,7 +22,11 @@ class AdminContentController extends Controller
         $items = array_map(function (array $item) use ($definition): array {
             foreach ($definition['fields'] as $name => $field) {
                 $value = $item[$name] ?? '';
-                $item[$name] = is_array($value) ? implode(', ', $value) : (string) $value;
+                $item[$name] = match (true) {
+                    $field['type'] === 'checkbox' => $value ? '1' : '0',
+                    is_array($value) => implode(', ', $value),
+                    default => (string) $value,
+                };
             }
 
             return $item;
@@ -39,17 +43,19 @@ class AdminContentController extends Controller
     {
         $fields = ContentSections::all()[$section]['fields'];
 
-        // Les lignes entièrement vides (ajoutées par erreur) sont ignorées.
+        // Les lignes entièrement vides (ajoutées par erreur) sont ignorées ; une case à cocher ne compte pas.
+        $checkboxes = array_keys(array_filter($fields, fn (array $field): bool => $field['type'] === 'checkbox'));
         $rows = array_values(array_filter(
             (array) $request->input('items', []),
-            fn ($row) => is_array($row) && count(array_filter($row, fn ($v) => trim((string) $v) !== '')) > 0,
+            fn ($row) => is_array($row) && count(array_filter(array_diff_key($row, array_flip($checkboxes)), fn ($v) => trim((string) $v) !== '')) > 0,
         ));
         $request->merge(['items' => $rows]);
 
         $rules = ['items' => ['array', 'max:50']];
         foreach ($fields as $name => $field) {
-            $maxLength = $field['type'] === 'textarea' ? 1000 : 255;
-            $rules["items.*.$name"] = [$field['required'] ? 'required' : 'nullable', 'string', 'max:'.$maxLength];
+            $rules["items.*.$name"] = $field['type'] === 'checkbox'
+                ? ['nullable', 'in:0,1']
+                : [$field['required'] ? 'required' : 'nullable', 'string', 'max:'.($field['type'] === 'textarea' ? 1000 : 255)];
         }
 
         $validated = $request->validate($rules, [], $this->attributeNames($fields));
@@ -58,9 +64,11 @@ class AdminContentController extends Controller
             $item = [];
             foreach ($fields as $name => $field) {
                 $value = trim((string) ($row[$name] ?? ''));
-                $item[$name] = $field['type'] === 'list'
-                    ? array_values(array_filter(array_map('trim', explode(',', $value)), fn ($v) => $v !== ''))
-                    : $value;
+                $item[$name] = match ($field['type']) {
+                    'list' => array_values(array_filter(array_map('trim', explode(',', $value)), fn ($v) => $v !== '')),
+                    'checkbox' => $value === '1',
+                    default => $value,
+                };
             }
 
             return $item;

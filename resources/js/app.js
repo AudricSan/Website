@@ -9,17 +9,35 @@ document.addEventListener('DOMContentLoaded', () => {
             const isOpen = !mobile.classList.contains('hidden');
             mobile.classList.toggle('hidden', isOpen);
             toggle.setAttribute('aria-expanded', String(!isOpen));
-            toggle.setAttribute('aria-label', isOpen ? 'Ouvrir le menu' : 'Fermer le menu');
+            toggle.setAttribute('aria-label', isOpen ? toggle.dataset.labelOpen : toggle.dataset.labelClose);
         });
 
         mobile.querySelectorAll('a').forEach((link) => {
             link.addEventListener('click', () => {
                 mobile.classList.add('hidden');
                 toggle.setAttribute('aria-expanded', 'false');
-                toggle.setAttribute('aria-label', 'Ouvrir le menu');
+                toggle.setAttribute('aria-label', toggle.dataset.labelOpen);
             });
         });
     }
+
+    // Sélecteur de langue : la pastille glisse vers la langue choisie, puis la page change.
+    document.querySelectorAll('.lang-switch a[data-lang-index]').forEach((link) => {
+        link.addEventListener('click', (event) => {
+            if (link.hasAttribute('aria-current') || event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) {
+                return;
+            }
+            event.preventDefault();
+            const group = link.closest('.lang-switch');
+            group.style.setProperty('--lang-index', link.dataset.langIndex);
+            group.querySelectorAll('a').forEach((other) => {
+                other.classList.toggle('text-white', other === link);
+                other.classList.toggle('text-muted', other !== link);
+            });
+            const delay = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 200;
+            setTimeout(() => { window.location.href = link.href; }, delay);
+        });
+    });
 
     const revealElements = document.querySelectorAll('.reveal');
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

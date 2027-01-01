@@ -54,3 +54,25 @@
         .js .reveal, .js .reveal.is-visible, a, button, input, textarea { transition: none; transform: none; }
     }
 }
+
+/* Japonais : hors des couches pour l'emporter sur les polices et espacements des composants. */
+:lang(ja) body, :lang(ja) .display-font { font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Noto Sans JP', sans-serif; }
+/* auto-phrase garde les groupes entiers ; anywhere coupe un groupe plus large que l'écran. */
+:lang(ja) h1 { line-height: 1.2; word-break: auto-phrase; overflow-wrap: anywhere; }
+:lang(ja) h2, :lang(ja) h3 { word-break: auto-phrase; overflow-wrap: anywhere; }
+@media (max-width: 639px) { :lang(ja) h1 { font-size: 2.5rem; } }
+:lang(ja) .display-font { letter-spacing: 0; }
+:lang(ja) .eyebrow, :lang(ja) .uppercase { letter-spacing: 0.04em; }
+
+/* Sélecteur de langue : la pastille glisse sous la langue active (--lang-index). */
+.lang-switch-pill {
+    position: absolute;
+    inset-block: 0.25rem;
+    left: 0.25rem;
+    width: calc((100% - 0.5rem) / 3);
+    border-radius: 9999px;
+    background: var(--color-ink);
+    transform: translateX(calc(var(--lang-index, 0) * 100%));
+    transition: transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@media (prefers-reduced-motion: reduce) { .lang-switch-pill { transition: none; } }

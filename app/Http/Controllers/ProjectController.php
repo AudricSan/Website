@@ -10,8 +10,8 @@ class ProjectController extends Controller
     public function index(): View
     {
         return view('projets', [
-            'title' => 'Projets — Audric Rosier',
-            'description' => 'Vitrine de projets d’Audric Rosier : sites web conçus et développés de bout en bout.',
+            'title' => __('Projets — Audric Rosier'),
+            'description' => __('Vitrine de projets d’Audric Rosier : sites web conçus et développés de bout en bout.'),
             'projects' => PortfolioData::projects(),
         ]);
     }

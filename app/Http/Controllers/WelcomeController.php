@@ -13,8 +13,8 @@ class WelcomeController extends Controller
     public function index(): View
     {
         return view('welcome', [
-            'title' => 'Audric Rosier — Développeur web & designer graphique',
-            'description' => 'Audric Rosier, développeur web et designer graphique installé au Japon : applications Laravel, sites WordPress, extensions Home Assistant. Ouvert aux missions et aux postes.',
+            'title' => __('Audric Rosier — Développeur web & designer graphique'),
+            'description' => __('Audric Rosier, développeur web et designer graphique installé au Japon : applications Laravel, sites WordPress, extensions Home Assistant. Ouvert aux missions et aux postes.'),
             'featuredProjects' => $this->featuredProjects(),
             'techStack' => PortfolioData::techStack(),
         ]);

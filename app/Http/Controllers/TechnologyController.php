@@ -10,8 +10,8 @@ class TechnologyController extends Controller
     public function index(): View
     {
         return view('technologie', [
-            'title' => 'Technologie — Audric Rosier',
-            'description' => 'Compétences d’Audric Rosier : PHP et Laravel, JavaScript, MySQL, WordPress, GitHub Actions, Docker, Home Assistant et design graphique.',
+            'title' => __('Technologie — Audric Rosier'),
+            'description' => __('Compétences d’Audric Rosier : PHP et Laravel, JavaScript, MySQL, WordPress, GitHub Actions, Docker, Home Assistant et design graphique.'),
             'technologies' => PortfolioData::techStack(),
         ]);
     }
