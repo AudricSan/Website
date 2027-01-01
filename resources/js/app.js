@@ -1,9 +1,8 @@
-// Navigation mobile + état du header + révélation au scroll
+// Navigation mobile + révélation au scroll
 
 document.addEventListener('DOMContentLoaded', () => {
     const toggle = document.getElementById('nav-toggle');
     const mobile = document.getElementById('nav-mobile');
-    const header = document.querySelector('header.site-nav');
 
     if (toggle && mobile) {
         toggle.addEventListener('click', () => {
@@ -20,12 +19,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 toggle.setAttribute('aria-label', 'Ouvrir le menu');
             });
         });
-    }
-
-    if (header) {
-        const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
-        onScroll();
-        window.addEventListener('scroll', onScroll, { passive: true });
     }
 
     const revealElements = document.querySelectorAll('.reveal');

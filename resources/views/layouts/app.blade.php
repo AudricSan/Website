@@ -14,14 +14,31 @@
         <meta property="og:title" content="{{ $title ?? 'Audric Rosier' }}">
         <meta property="og:description" content="{{ $description ?? 'Portfolio d’Audric Rosier, développeur web et designer graphique basé au Japon.' }}">
         <meta property="og:url" content="{{ url()->current() }}">
-        <meta property="og:image" content="{{ url('/images/me.jpg') }}">
-        <meta property="og:image:width" content="775">
-        <meta property="og:image:height" content="969">
+        <meta property="og:image" content="{{ url('/images/og-image.jpg') }}">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="Audric Rosier, développeur web et designer graphique au Japon">
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:title" content="{{ $title ?? 'Audric Rosier' }}">
         <meta name="twitter:description" content="{{ $description ?? 'Portfolio d’Audric Rosier, développeur web et designer graphique basé au Japon.' }}">
-        <meta name="twitter:image" content="{{ url('/images/me.jpg') }}">
+        <meta name="twitter:image" content="{{ url('/images/og-image.jpg') }}">
         <link rel="canonical" href="{{ url()->current() }}">
+        <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+        <script>document.documentElement.classList.add('js')</script>
+        <script type="application/ld+json">
+            {!! json_encode([
+                '@context' => 'https://schema.org',
+                '@type' => 'Person',
+                'name' => 'Audric Rosier',
+                'jobTitle' => 'Développeur web & designer graphique',
+                'url' => url('/'),
+                'image' => url('/images/me.jpg'),
+                'email' => 'mailto:'.config('site.contact_email'),
+                'address' => ['@type' => 'PostalAddress', 'addressCountry' => 'JP'],
+                'knowsLanguage' => ['fr', 'en', 'ja'],
+                'sameAs' => array_values(config('site.profiles')),
+            ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) !!}
+        </script>
         <link rel="icon" type="image/svg+xml" href="/favicon.svg">
         <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
         <link rel="preconnect" href="https://fonts.googleapis.com">

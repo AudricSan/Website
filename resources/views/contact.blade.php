@@ -15,18 +15,14 @@
             <div class="space-y-4 lg:col-span-4">
                 <div class="tile reveal bg-peach-soft">
                     <p class="eyebrow">Email</p>
-                    <a href="mailto:audricrosier@gmail.com" class="mt-3 block text-lg font-bold text-ink hover:text-accent transition">audricrosier@gmail.com</a>
-                </div>
-                <div class="tile reveal bg-mint-soft">
-                    <p class="eyebrow">Téléphone</p>
-                    <a href="tel:+32485836132" class="mt-3 block text-lg font-bold text-ink hover:text-accent transition">+32 4 85 83 61 32</a>
+                    <a href="mailto:{{ config('site.contact_email') }}" class="mt-3 block text-lg font-bold text-ink hover:text-accent transition">{{ config('site.contact_email') }}</a>
                 </div>
                 <div class="tile reveal bg-sky-soft">
                     <p class="eyebrow">Réseaux</p>
                     <ul class="mt-4 space-y-3 text-sm font-bold">
-                        <li><a href="https://www.linkedin.com/in/audricrosier/" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-accent transition">LinkedIn</a></li>
-                        <li><a href="https://github.com/AudricSan" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-accent transition">GitHub</a></li>
-                        <li><a href="https://www.instagram.com/audric_san/" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-accent transition">Instagram</a></li>
+                        @foreach (config('site.profiles') as $label => $url)
+                            <li><a href="{{ $url }}" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-accent transition">{{ $label }}</a></li>
+                        @endforeach
                     </ul>
                 </div>
             </div>
@@ -53,23 +49,23 @@
                         <div>
                             <label for="name" class="mb-2 block text-sm font-bold text-ink">Nom</label>
                             <input id="name" name="name" type="text" autocomplete="name" required value="{{ old('name') }}" class="field-input" placeholder="Votre nom…" @error('name') aria-invalid="true" aria-describedby="name-error" @enderror>
-                            @error('name') <p id="name-error" class="mt-2 text-sm font-bold text-accent" role="alert">{{ $message }}</p> @enderror
+                            @error('name') <p id="name-error" class="mt-2 text-sm font-bold text-accent-strong" role="alert">{{ $message }}</p> @enderror
                         </div>
                         <div>
                             <label for="email" class="mb-2 block text-sm font-bold text-ink">Email</label>
                             <input id="email" name="email" type="email" autocomplete="email" spellcheck="false" required value="{{ old('email') }}" class="field-input" placeholder="vous@exemple.com…" @error('email') aria-invalid="true" aria-describedby="email-error" @enderror>
-                            @error('email') <p id="email-error" class="mt-2 text-sm font-bold text-accent" role="alert">{{ $message }}</p> @enderror
+                            @error('email') <p id="email-error" class="mt-2 text-sm font-bold text-accent-strong" role="alert">{{ $message }}</p> @enderror
                         </div>
                     </div>
                     <div>
                         <label for="subject" class="mb-2 block text-sm font-bold text-ink">Sujet</label>
                         <input id="subject" name="subject" type="text" autocomplete="off" required value="{{ old('subject') }}" class="field-input" placeholder="Le sujet de votre message…" @error('subject') aria-invalid="true" aria-describedby="subject-error" @enderror>
-                        @error('subject') <p id="subject-error" class="mt-2 text-sm font-bold text-accent" role="alert">{{ $message }}</p> @enderror
+                        @error('subject') <p id="subject-error" class="mt-2 text-sm font-bold text-accent-strong" role="alert">{{ $message }}</p> @enderror
                     </div>
                     <div>
                         <label for="message" class="mb-2 block text-sm font-bold text-ink">Message</label>
                         <textarea id="message" name="message" rows="6" autocomplete="off" required class="field-input resize-y" placeholder="Décrivez votre projet…" @error('message') aria-invalid="true" aria-describedby="message-error" @enderror>{{ old('message') }}</textarea>
-                        @error('message') <p id="message-error" class="mt-2 text-sm font-bold text-accent" role="alert">{{ $message }}</p> @enderror
+                        @error('message') <p id="message-error" class="mt-2 text-sm font-bold text-accent-strong" role="alert">{{ $message }}</p> @enderror
                     </div>
                     <button type="submit" class="btn-primary">Envoyer le message</button>
                     @if (config('site.static'))

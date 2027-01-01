@@ -2,8 +2,6 @@
 
 namespace Tests\Feature;
 
-use Illuminate\Foundation\Testing\RefreshDatabase;
-use Illuminate\Foundation\Testing\WithFaker;
 use Tests\TestCase;
 
 class ContactTest extends TestCase
@@ -16,6 +14,20 @@ class ContactTest extends TestCase
         $response = $this->get('/contact');
 
         $response->assertStatus(200);
+    }
+
+    /**
+     * Public pages expose structured data and profiles, but no phone number.
+     */
+    public function test_pages_expose_person_data_without_phone(): void
+    {
+        $this->get('/contact')
+            ->assertOk()
+            ->assertSee('"@type":"Person"', false)
+            ->assertSee('"sameAs":["https://www.linkedin.com/in/audricrosier/"', false)
+            ->assertDontSee('tel:', false);
+
+        $this->get('/projets')->assertOk()->assertSee('Voir le code');
     }
 
     /**

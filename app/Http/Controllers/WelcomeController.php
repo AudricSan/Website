@@ -14,7 +14,7 @@ class WelcomeController extends Controller
     {
         return view('welcome', [
             'title' => 'Audric Rosier — Développeur web & designer graphique',
-            'description' => 'Portfolio et vitrine de projets d’Audric Rosier, développeur web et designer graphique au Japon.',
+            'description' => 'Audric Rosier, développeur web et designer graphique installé au Japon : applications Laravel, sites WordPress, extensions Home Assistant. Ouvert aux missions et aux postes.',
             'featuredProjects' => $this->featuredProjects(),
             'techStack' => PortfolioData::techStack(),
         ]);
@@ -27,6 +27,6 @@ class WelcomeController extends Controller
      */
     private function featuredProjects(): array
     {
-        return array_slice(PortfolioData::projects(), 0, 2);
+        return array_slice(PortfolioData::projects(), 0, 4);
     }
 }

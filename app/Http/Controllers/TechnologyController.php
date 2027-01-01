@@ -11,7 +11,7 @@ class TechnologyController extends Controller
     {
         return view('technologie', [
             'title' => 'Technologie — Audric Rosier',
-            'description' => 'Compétences techniques d’Audric Rosier : HTML, CSS, JavaScript, PHP, MySQL, Laravel, NodeJS.',
+            'description' => 'Compétences d’Audric Rosier : PHP et Laravel, JavaScript, MySQL, WordPress, GitHub Actions, Docker, Home Assistant et design graphique.',
             'technologies' => PortfolioData::techStack(),
         ]);
     }

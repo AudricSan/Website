@@ -6,7 +6,7 @@
             <div class="max-w-3xl">
                 <p class="eyebrow">Projets</p>
                 <h1 class="display-font mt-4 text-5xl font-extrabold text-ink sm:text-7xl">Travaux <span class="text-accent">sélectionnés.</span></h1>
-                <p class="mt-6 max-w-2xl text-lg text-muted">Des projets conçus et développés de bout en bout, avec le souci du détail visuel et de la qualité du code.</p>
+                <p class="mt-6 max-w-2xl text-lg text-muted">Des applications en production, des extensions open source et des sites. Le code de la plupart est public sur GitHub.</p>
             </div>
             <img src="/images/mascot/kitsune-heureux.svg" alt="" aria-hidden="true" class="w-28 shrink-0 sm:w-36" loading="lazy" decoding="async">
         </div>

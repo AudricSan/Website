@@ -7,7 +7,6 @@ use App\Http\Controllers\ContactController;
 use App\Http\Controllers\ExperienceController;
 use App\Http\Controllers\ProjectController;
 use App\Http\Controllers\TechnologyController;
-use App\Http\Controllers\VersionController;
 use App\Http\Controllers\WelcomeController;
 use App\Http\Middleware\EnsureAdmin;
 use App\Support\ContentSections;
@@ -20,9 +19,6 @@ Route::get('/technologie', [TechnologyController::class, 'index'])->name('techno
 Route::get('/experience', [ExperienceController::class, 'index'])->name('experience');
 Route::get('/contact', [ContactController::class, 'show'])->name('contact');
 Route::post('/contact', [ContactController::class, 'submit'])->name('contact.submit');
-
-Route::get('/versions', [VersionController::class, 'index'])->name('versions.index');
-Route::get('/versions/{slug}', [VersionController::class, 'show'])->name('versions.show');
 
 Route::prefix('admin')->name('admin.')->group(function () {
     Route::get('/login', [AdminAuthController::class, 'show'])->name('login');

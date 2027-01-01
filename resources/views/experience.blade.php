@@ -5,8 +5,8 @@
         <div class="reveal flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <div class="max-w-3xl">
                 <p class="eyebrow">Parcours</p>
-                <h1 class="display-font mt-4 text-5xl font-extrabold text-ink sm:text-7xl">Expérience & <span class="text-sun">formation.</span></h1>
-                <p class="mt-6 max-w-2xl text-lg text-muted">Un parcours hybride, entre design, développement et terrain — qui nourrit ma façon de construire des produits web utiles.</p>
+                <h1 class="display-font mt-4 text-5xl font-extrabold text-ink sm:text-7xl">Expérience & <span class="text-sun-strong">formation.</span></h1>
+                <p class="mt-6 max-w-2xl text-lg text-muted">Graphisme, puis développement web, et des années de terrain dans la vente, la restauration et l’accueil, en Belgique puis au Japon. C’est ce terrain qui m’a fait écrire Kintai.</p>
             </div>
             <img src="/images/mascot/kitsune-livre.svg" alt="" aria-hidden="true" class="w-28 shrink-0 sm:w-36" loading="lazy" decoding="async">
         </div>
@@ -39,8 +39,12 @@
                 @endforeach
 
                 <div class="tile reveal bg-ink text-white">
-                    <p class="eyebrow !text-sun">En bref</p>
-                    <p class="display-font mt-4 text-2xl font-extrabold">Le design m’a appris à voir. Le code m’a appris à construire.</p>
+                    <p class="eyebrow !text-sun">Langues</p>
+                    <ul class="mt-4 space-y-3 text-sm text-white/80">
+                        <li><span class="font-bold text-white">Français</span> : langue maternelle</li>
+                        <li><span class="font-bold text-white">Anglais</span> : B2 professionnel</li>
+                        <li><span class="font-bold text-white">Japonais</span> : JLPT N4, parlé chaque jour au travail</li>
+                    </ul>
                 </div>
             </div>
         </div>

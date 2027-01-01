@@ -5,8 +5,8 @@
         <div class="reveal flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <div class="max-w-3xl">
                 <p class="eyebrow">Technologie</p>
-                <h1 class="display-font mt-4 text-5xl font-extrabold text-ink sm:text-7xl">Outils & <span class="text-mint">maîtrise.</span></h1>
-                <p class="mt-6 max-w-2xl text-lg text-muted">Les technologies que j’utilise au quotidien pour concevoir des expériences web soignées, du prototype à la mise en ligne.</p>
+                <h1 class="display-font mt-4 text-5xl font-extrabold text-ink sm:text-7xl">Outils & <span class="text-mint-strong">maîtrise.</span></h1>
+                <p class="mt-6 max-w-2xl text-lg text-muted">Ce que j’utilise, et sur quels projets.</p>
             </div>
             <img src="/images/mascot/tanuki-outils.svg" alt="" aria-hidden="true" class="w-28 shrink-0 sm:w-36" loading="lazy" decoding="async">
         </div>

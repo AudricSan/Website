@@ -21,6 +21,10 @@
     --color-sky: #84b6f4;
     --color-sky-soft: #eef5ff;
     --color-accent: #e06245;
+    /* Variantes foncées pour le texte : AA en petit texte (accent) ou en titre (mint, sun). */
+    --color-accent-strong: #bf4327;
+    --color-mint-strong: #3f9a70;
+    --color-sun-strong: #a87b10;
 }
 
 @layer base {
@@ -42,10 +46,11 @@
     .field-input { @apply w-full rounded-2xl border border-line bg-white px-4 py-3 text-ink placeholder:text-muted/70 focus:border-accent focus:outline-none; }
     .field-input[aria-invalid="true"] { @apply border-accent bg-peach-soft; }
     .tag { @apply inline-flex rounded-full border border-black/5 bg-white/70 px-3 py-1 text-xs font-bold text-ink/80; }
-    .reveal { opacity: 0; transform: translateY(12px); transition: opacity 450ms ease, transform 450ms ease; }
-    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    /* Masqué seulement si le JS tourne : sans JS (ou s'il échoue), le contenu reste visible. */
+    .js .reveal { opacity: 0; transform: translateY(12px); transition: opacity 450ms ease, transform 450ms ease; }
+    .js .reveal.is-visible { opacity: 1; transform: translateY(0); }
     @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
-        .reveal, .reveal.is-visible, a, button, input, textarea { transition: none; transform: none; }
+        .js .reveal, .js .reveal.is-visible, a, button, input, textarea { transition: none; transform: none; }
     }
 }
